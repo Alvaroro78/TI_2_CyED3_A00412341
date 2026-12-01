@@ -1,0 +1,7 @@
+Model,Config,Accuracy,Precision,Recall,F1-score,Cohen's Kappa
+Dense NN,"emb 64, units 64, dropout 0.3, lr 0.001, epochs 10",0.755,0.7475728155339806,0.77,0.7586206896551724,0.51
+Dense NN (tuned),"emb 32, units 32, dropout 0.3, lr 0.003, epochs 4",0.795,0.7864077669902912,0.81,0.7980295566502463,0.5900000000000001
+Vanilla RNN,"emb 64, units 64, dropout 0.3, lr 0.001, epochs 10",0.62,0.6276595744680851,0.59,0.6082474226804123,0.24
+Vanilla RNN (tuned),"emb 128, units 32, dropout 0.3, lr 0.003, epochs 1",0.635,0.6483516483516484,0.59,0.6178010471204188,0.27
+LSTM,"emb 64, units 64, dropout 0.3, lr 0.001, epochs 10",0.695,0.6611570247933884,0.8,0.7239819004524887,0.39
+LSTM (tuned),"emb 32, units 32, dropout 0.3, lr 0.003, epochs 3",0.74,0.74,0.74,0.74,0.48
