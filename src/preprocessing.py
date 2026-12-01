@@ -1,24 +1,28 @@
-"""Funciones reutilizables de preparación de datos para GoEmotions (CyED3 IT2)."""
+"""Reusable data-preparation functions for GoEmotions (CyED3 Integrative Task 2)."""
 import re
+import string
+
 import pandas as pd
 
 BASE_URL = "https://raw.githubusercontent.com/google-research/google-research/master/goemotions/data"
+SPLIT_FILES = ["train.tsv", "dev.tsv", "test.tsv"]
+COLUMNS = ["text", "labels", "id"]
 
 
-# ---------- Paso 1: carga ----------
-def cargar_split(ruta_o_url):
-    """Carga un TSV de GoEmotions (sin encabezado)."""
-    return pd.read_csv(ruta_o_url, sep="\t", header=None, names=["text", "labels", "id"])
+# ---------- Step 1: loading ----------
+def load_split(path_or_url):
+    """Load one GoEmotions TSV file (the files have no header row)."""
+    return pd.read_csv(path_or_url, sep="\t", header=None, names=COLUMNS)
 
 
-def parsear_labels(serie_labels):
-    """Convierte '2,25' -> [2, 25]."""
-    return serie_labels.astype(str).str.split(",").apply(lambda xs: [int(x) for x in xs])
+def parse_labels(labels_series):
+    """Convert label strings into lists of ints: '2,25' -> [2, 25]."""
+    return labels_series.astype(str).str.split(",").apply(lambda xs: [int(x) for x in xs])
 
 
-# ---------- Paso 2: sentimiento ----------
-def construir_grupos(emotions, sentiment_mapping):
-    """Traduce el mapeo oficial (nombres) a conjuntos de IDs."""
+# ---------- Step 2: sentiment assignment ----------
+def build_groups(emotions, sentiment_mapping):
+    """Translate the official mapping (emotion names) into sets of emotion IDs."""
     return {
         "pos": {emotions.index(e) for e in sentiment_mapping["positive"]},
         "neg": {emotions.index(e) for e in sentiment_mapping["negative"]},
@@ -27,101 +31,101 @@ def construir_grupos(emotions, sentiment_mapping):
     }
 
 
-def asignar_sentimiento(ids, grupos):
-    """Devuelve 'positive', 'negative' o el motivo de exclusión (revisado en orden)."""
-    s = set(ids)
-    if grupos["neutral"] in s:
-        return "excluido_neutral"
-    if s & grupos["amb"]:
-        return "excluido_ambiguo"
-    if s & grupos["pos"] and s & grupos["neg"]:
-        return "excluido_mixto"
-    if s <= grupos["pos"]:
+def assign_sentiment(ids, groups):
+    """Return 'positive', 'negative', or the exclusion reason (checked in a fixed order)."""
+    s = set(ids)  # a set lets us check ALL labels, not only the first one
+    if groups["neutral"] in s:
+        return "excluded_neutral"
+    if s & groups["amb"]:
+        return "excluded_ambiguous"
+    if s & groups["pos"] and s & groups["neg"]:
+        return "excluded_mixed"
+    if s <= groups["pos"]:
         return "positive"
-    if s <= grupos["neg"]:
+    if s <= groups["neg"]:
         return "negative"
-    return "excluido_desconocido"
+    return "excluded_unknown"  # should never happen with valid IDs
 
 
-# ---------- Paso 3: duplicados ----------
-def normalizar_para_duplicados(texto):
-    """Versión del texto SOLO para comparar duplicados (no es el preprocesamiento final)."""
-    texto = texto.lower().strip()
-    return re.sub(r"\s+", " ", texto)  # varios espacios -> uno
+# ---------- Step 3: deduplication ----------
+def normalize_for_duplicates(text):
+    """Lowercase and collapse whitespace. Used ONLY to compare duplicates."""
+    text = text.lower().strip()
+    return re.sub(r"\s+", " ", text)
 
 
-def deduplicar(df):
+def deduplicate(df):
     """
-    1) Elimina textos repetidos con sentimientos distintos (conflicto).
-    2) De los repetidos sin conflicto, conserva la primera aparición.
-    Devuelve (df_limpio, reporte).
+    1) Remove every copy of a text that appears with different sentiments (conflict).
+    2) For the remaining repeated texts, keep the first occurrence.
+    Returns (clean_df, report).
     """
     df = df.copy()
-    df["text_norm"] = df["text"].apply(normalizar_para_duplicados)
+    df["text_norm"] = df["text"].apply(normalize_for_duplicates)
 
-    n_sentimientos = df.groupby("text_norm")["sentimiento"].nunique()
-    textos_conflicto = n_sentimientos[n_sentimientos > 1].index
+    n_sentiments = df.groupby("text_norm")["sentiment"].nunique()
+    conflicting_texts = n_sentiments[n_sentiments > 1].index
 
-    sin_conflicto = df[~df["text_norm"].isin(textos_conflicto)]
-    limpio = sin_conflicto.drop_duplicates(subset="text_norm", keep="first")
+    no_conflict = df[~df["text_norm"].isin(conflicting_texts)]
+    clean = no_conflict.drop_duplicates(subset="text_norm", keep="first")
 
-    reporte = {
-        "filas_entrada": len(df),
-        "textos_en_conflicto": len(textos_conflicto),
-        "filas_eliminadas_por_conflicto": len(df) - len(sin_conflicto),
-        "filas_eliminadas_por_repeticion": len(sin_conflicto) - len(limpio),
-        "filas_salida": len(limpio),
+    report = {
+        "rows_in": len(df),
+        "conflicting_texts": len(conflicting_texts),
+        "rows_removed_conflict": len(df) - len(no_conflict),
+        "rows_removed_repeated": len(no_conflict) - len(clean),
+        "rows_out": len(clean),
     }
-    return limpio, reporte
-
-    # ---------- Paso 4: muestreo ----------
-def muestrear_balanceado(df, n_por_clase=500, seed=42):
-    """Toma n comentarios al azar de cada sentimiento, de forma reproducible."""
-    return df.groupby("sentimiento", group_keys=False).sample(n=n_por_clase, random_state=seed)
-
-# ---------- Paso 5: preprocesamiento de texto ----------
-import string
-
-PUNTUACION = set(string.punctuation) | {"’", "‘", "“", "”", "…", "–", "—"}
-TOKENS_ESPECIALES = {"[name]", "[religion]"}
-NEGACIONES_BASE = {"no", "not", "nor", "never", "none", "nothing", "nobody", "neither", "nowhere"}
-
-# Regex del tokenizador, en orden de prioridad:
-#   1) tokens enmascarados [name] / [religion]
-#   2) palabras, con contracción opcional (don't, it's)
-#   3) cualquier otro carácter suelto que no sea espacio (puntuación, emojis)
-_PATRON_TOKEN = re.compile(r"\[name\]|\[religion\]|[a-z0-9]+(?:'[a-z]+)?|[^\w\s]")
+    return clean, report
 
 
-def minusculas(texto):
-    return texto.lower()
+# ---------- Step 4: sampling ----------
+def sample_balanced(df, n_per_class=500, seed=42):
+    """Randomly sample n comments per sentiment class, reproducibly."""
+    return df.groupby("sentiment", group_keys=False).sample(n=n_per_class, random_state=seed)
 
 
-def tokenizar(texto):
-    texto = texto.replace("’", "'")  # unificar apóstrofo curvo -> recto
-    return _PATRON_TOKEN.findall(texto)
+# ---------- Step 5: text preprocessing ----------
+PUNCTUATION = set(string.punctuation) | {"’", "‘", "“", "”", "…", "–", "—"}
+MASKED_TOKENS = {"[name]", "[religion]"}
+BASE_NEGATIONS = {"no", "not", "nor", "never", "none", "nothing", "nobody", "neither", "nowhere"}
+
+# Tokenizer regex, in priority order:
+#   1) masked tokens [name] / [religion]
+#   2) words with an optional contraction (don't, it's)
+#   3) any other single non-space character (punctuation, emojis)
+_TOKEN_PATTERN = re.compile(r"\[name\]|\[religion\]|[a-z0-9]+(?:'[a-z]+)?|[^\w\s]")
 
 
-def es_puntuacion(token):
-    return all(ch in PUNTUACION for ch in token)
+def to_lowercase(text):
+    return text.lower()
 
 
-def quitar_puntuacion(tokens):
-    return [t for t in tokens if not es_puntuacion(t)]
+def tokenize(text):
+    text = text.replace("’", "'")  # curly apostrophe -> straight apostrophe
+    return _TOKEN_PATTERN.findall(text)
 
 
-def construir_stopwords(lista_stopwords):
-    """Stopwords de NLTK MENOS las negaciones (excepción documentada)."""
-    negaciones = NEGACIONES_BASE | {w for w in lista_stopwords if w.endswith("n't")}
-    return set(lista_stopwords) - negaciones
+def is_punctuation(token):
+    return all(ch in PUNCTUATION for ch in token)
 
 
-def quitar_stopwords(tokens, stopwords):
+def remove_punctuation(tokens):
+    return [t for t in tokens if not is_punctuation(t)]
+
+
+def build_stopwords(stopword_list):
+    """NLTK stopwords MINUS negations (documented exception)."""
+    negations = BASE_NEGATIONS | {w for w in stopword_list if w.endswith("n't")}
+    return set(stopword_list) - negations
+
+
+def remove_stopwords(tokens, stopwords):
     return [t for t in tokens if t not in stopwords]
 
 
-def preprocesar(texto, stopwords):
-    """Pipeline completo: minúsculas -> tokenizar -> sin puntuación -> sin stopwords."""
-    tokens = tokenizar(minusculas(texto))
-    tokens = quitar_puntuacion(tokens)
-    return quitar_stopwords(tokens, stopwords)
+def preprocess(text, stopwords):
+    """Full pipeline: lowercase -> tokenize -> remove punctuation -> remove stopwords."""
+    tokens = tokenize(to_lowercase(text))
+    tokens = remove_punctuation(tokens)
+    return remove_stopwords(tokens, stopwords)
