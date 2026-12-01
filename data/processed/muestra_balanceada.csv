@@ -1,0 +1,1001 @@
+text,labels,id,split_original,label_ids,n_labels,sentimiento,text_norm
+"Basic translation ""I'd rape you if I weren't a virgin!"" Super creepy.",11,ed6gnl8,train,[11],1,negative,"basic translation ""i'd rape you if i weren't a virgin!"" super creepy."
+And completely daft,3,eey0ta7,train,[3],1,negative,and completely daft
+It’s so sad that i can play all these Zelda games on my 3DS but not my Switch. I have like 12 Zelda games on my 3DS,25,edpb1ly,train,[25],1,negative,it’s so sad that i can play all these zelda games on my 3ds but not my switch. i have like 12 zelda games on my 3ds
+I don’t think anyone will miss me either aha,25,efekalm,train,[25],1,negative,i don’t think anyone will miss me either aha
+Oh my [NAME] I saw the rocks below the dog and feared the worst!,14,eeked6o,train,[14],1,negative,oh my [name] i saw the rocks below the dog and feared the worst!
+"No one to blame here, bad luck is what it is.",25,ee80lw0,train,[25],1,negative,"no one to blame here, bad luck is what it is."
+I hate when I get extremely bored doing something that was once all consuming.,"2,3",eeptmo5,train,"[2, 3]",2,negative,i hate when i get extremely bored doing something that was once all consuming.
+Stop attacking me.,3,ef810x9,dev,[3],1,negative,stop attacking me.
+I'm lost here,"9,25",eea2snu,train,"[9, 25]",2,negative,i'm lost here
+My parents are going to kill me when they find out.,14,edulavo,train,[14],1,negative,my parents are going to kill me when they find out.
+Tell him he needs to go to rehab or he’ll be kicked out.,2,edndmmt,train,[2],1,negative,tell him he needs to go to rehab or he’ll be kicked out.
+"Bah gawd, she is broken in half!",9,eek00s6,train,[9],1,negative,"bah gawd, she is broken in half!"
+Yep because running a blower for 5 minutes caused it. Not the millions of vehicles or factories we have.,10,efajev6,train,[10],1,negative,yep because running a blower for 5 minutes caused it. not the millions of vehicles or factories we have.
+"Eh, some people grow up, get tired of banging their heads and decide to start using them instead 😜","2,3",eehvn3u,dev,"[2, 3]",2,negative,"eh, some people grow up, get tired of banging their heads and decide to start using them instead 😜"
+Food stamps are a disgrace. People should get money!,10,ed9gcrt,train,[10],1,negative,food stamps are a disgrace. people should get money!
+annoyed at most,"2,3",eetglmt,train,"[2, 3]",2,negative,annoyed at most
+"Really worried about NISA translating it, but at this point I don't care any more, as long as we get an english version of it.",19,ee9uyrp,test,[19],1,negative,"really worried about nisa translating it, but at this point i don't care any more, as long as we get an english version of it."
+So you're saying the penalty for DUI is the same as texting and driving? Because that's what I've been saying it isn't true.,10,efdat3z,train,[10],1,negative,so you're saying the penalty for dui is the same as texting and driving? because that's what i've been saying it isn't true.
+UNCLE RADITZ IS PISSED!!!,3,efcqelt,train,[3],1,negative,uncle raditz is pissed!!!
+Don't date broke/jobless women. I have a job and I always offer to pay the bill or split.,10,eevn2au,train,[10],1,negative,don't date broke/jobless women. i have a job and i always offer to pay the bill or split.
+"indeed, but im worried that this matchup will end up as the biggest bait since years and rookie will crush him badly",14,edzr4bj,train,[14],1,negative,"indeed, but im worried that this matchup will end up as the biggest bait since years and rookie will crush him badly"
+That's because there are a lot of other attrocities that have happened since then. [NAME] aren't the only ones facing discrimination.,"3,10",ef7rbgq,train,"[3, 10]",2,negative,that's because there are a lot of other attrocities that have happened since then. [name] aren't the only ones facing discrimination.
+Not my sub not my problem,10,efh5jz9,train,[10],1,negative,not my sub not my problem
+My entire body aches now,25,eew4z75,train,[25],1,negative,my entire body aches now
+Your opinion doesn’t matter enough to me to trigger me :),10,edg96mx,train,[10],1,negative,your opinion doesn’t matter enough to me to trigger me :)
+Yeah feel bad for people paying 200 to watch this crap. Better hockey watching my sons novice games.,"3,11",ee3czat,train,"[3, 11]",2,negative,yeah feel bad for people paying 200 to watch this crap. better hockey watching my sons novice games.
+The contempt from [NAME] in these threads lately is seriously disappointing.,9,ed5mq58,train,[9],1,negative,the contempt from [name] in these threads lately is seriously disappointing.
+"Hmm, I understand your frustration then",2,ef9hb6y,train,[2],1,negative,"hmm, i understand your frustration then"
+They are super super awkward.,12,eenfgny,train,[12],1,negative,they are super super awkward.
+I can’t believe you’re comparing drug use to interracial marriage. Racists like you disgust me.,11,ee2tkqb,train,[11],1,negative,i can’t believe you’re comparing drug use to interracial marriage. racists like you disgust me.
+She already is. The darling that WTA so badly needed with the talent to back,3,ef09309,train,[3],1,negative,she already is. the darling that wta so badly needed with the talent to back
+Something is eating this poor redditor and I don’t think it’s the injustice of society at large to accept face tattoos.,10,efaegvh,test,[10],1,negative,something is eating this poor redditor and i don’t think it’s the injustice of society at large to accept face tattoos.
+I don't have children yet so I will just have a long conversation with my balls tonight,"9,25",efar486,train,"[9, 25]",2,negative,i don't have children yet so i will just have a long conversation with my balls tonight
+I tell them my wife died in a car accident 10 years ago and I couldn’t fall in love again. I’ve never been married.,"16,25",ee18lyn,train,"[16, 25]",2,negative,i tell them my wife died in a car accident 10 years ago and i couldn’t fall in love again. i’ve never been married.
+I saw the video. It was more awkward than anything.,11,eehxw06,train,[11],1,negative,i saw the video. it was more awkward than anything.
+Rename yours to Fuck and let alphabetical order take care of the rest.,3,eeqcpig,train,[3],1,negative,rename yours to fuck and let alphabetical order take care of the rest.
+Yeah because what we should do is continue to be an absolute embarrassment.,12,eeewn4q,train,[12],1,negative,yeah because what we should do is continue to be an absolute embarrassment.
+Heaven forbid you do some actual research.,3,edtvmq5,train,[3],1,negative,heaven forbid you do some actual research.
+*I hate laughing!*,3,eemfkfp,train,[3],1,negative,*i hate laughing!*
+You should be embarrassed. Not only because you are a adulterer but because you are a pedo for thinking of your son.,12,eedvwoz,test,[12],1,negative,you should be embarrassed. not only because you are a adulterer but because you are a pedo for thinking of your son.
+I can see why you’ll never be in a leadership position.,10,ee7yldq,test,[10],1,negative,i can see why you’ll never be in a leadership position.
+"Not surprised, damn that sucks. Concussions are awful.",11,efdjog4,train,[11],1,negative,"not surprised, damn that sucks. concussions are awful."
+Oke thats really disappointing of him. Although his thoughts are constanly changing. He used to even be an ancap at some point.,9,eevvj5z,train,[9],1,negative,oke thats really disappointing of him. although his thoughts are constanly changing. he used to even be an ancap at some point.
+"There has been the odd occasion without condoms. No deep penetration, but never the less. Some. I feel awful.",11,ef4nkye,train,[11],1,negative,"there has been the odd occasion without condoms. no deep penetration, but never the less. some. i feel awful."
+Old dirty Bastard?,"2,3",edivvjm,train,"[2, 3]",2,negative,old dirty bastard?
+There are no male versions of feminists. Men live in a different social reality than women.,10,ed1at3i,train,[10],1,negative,there are no male versions of feminists. men live in a different social reality than women.
+"seems odd, when you guys consume much more pizza, I would say overall than us",12,eeomrth,train,[12],1,negative,"seems odd, when you guys consume much more pizza, i would say overall than us"
+You’re wrong. Source: I looked before I commented the first time.,10,edgsl7n,test,[10],1,negative,you’re wrong. source: i looked before i commented the first time.
+"Take your upvote, you no good bastard.",2,edy47ix,train,[2],1,negative,"take your upvote, you no good bastard."
+"And Mac and cheese is shit too. If a grown man has to eat children's food, then STAHMs can get minimum wage jobs","3,10",efa3pv4,train,"[3, 10]",2,negative,"and mac and cheese is shit too. if a grown man has to eat children's food, then stahms can get minimum wage jobs"
+Oh god another injury,25,edcmhdm,test,[25],1,negative,oh god another injury
+"[NAME] shot has been quite frankly terrible tonight, wayy too strong on most of his looks",14,ed4cpjo,test,[14],1,negative,"[name] shot has been quite frankly terrible tonight, wayy too strong on most of his looks"
+I had smoothies in the past with these packets. Solid as fuck. Dragonfruit one too.,9,edc6whb,dev,[9],1,negative,i had smoothies in the past with these packets. solid as fuck. dragonfruit one too.
+"Nah, I like that they come here and tell on themselves. ",10,eesfj33,train,[10],1,negative,"nah, i like that they come here and tell on themselves."
+Yeah but you're not anymore I'm afraid.,14,edi4n6c,train,[14],1,negative,yeah but you're not anymore i'm afraid.
+Yeah tis marketing tweet from the melbourne AFLW team about their captain seems like marketing being pushed down my throat. You woke af.,3,edlcwqy,train,[3],1,negative,yeah tis marketing tweet from the melbourne aflw team about their captain seems like marketing being pushed down my throat. you woke af.
+"Nope, no deal far more likely to starve the country than U-boat blockade.",10,ef7rv7u,train,[10],1,negative,"nope, no deal far more likely to starve the country than u-boat blockade."
+Don't kink shame,10,eeqta1y,test,[10],1,negative,don't kink shame
+"Will see,still better for Chelsea then [NAME] who looked completely lost and devoid of any confidence lately",25,ee9wu3p,train,[25],1,negative,"will see,still better for chelsea then [name] who looked completely lost and devoid of any confidence lately"
+[NAME] is actually a terrible player,10,ee0sbm3,train,[10],1,negative,[name] is actually a terrible player
+I am. But I presume you are gonna tell me I'm wrong because it doesn't line up with your experiences - whatever.,3,eerhhyz,train,[3],1,negative,i am. but i presume you are gonna tell me i'm wrong because it doesn't line up with your experiences - whatever.
+he ded.... and why the fuck these POSs have cellphones in prison.,"2,3",ef9mmow,train,"[2, 3]",2,negative,he ded.... and why the fuck these poss have cellphones in prison.
+"A pencil skirt is tight around the hips with a slit in the back, not swishy. Does that make sense?",3,edrqeoa,train,[3],1,negative,"a pencil skirt is tight around the hips with a slit in the back, not swishy. does that make sense?"
+I don’t believe the mislintat or the big joke parts,10,ef92vm2,train,[10],1,negative,i don’t believe the mislintat or the big joke parts
+My cousin is coming back as interim exec chef this week until we get a new chef. If you are my cousin the answer is NO!,"3,10",eeu4hgf,test,"[3, 10]",2,negative,my cousin is coming back as interim exec chef this week until we get a new chef. if you are my cousin the answer is no!
+I wanted to slap her when she told him she could have died and it would be his fault.,2,ee4vkmr,train,[2],1,negative,i wanted to slap her when she told him she could have died and it would be his fault.
+That's how I used to feel but contracting oneitis added a heaping shitpile of loneliness and agony on top,9,eextepw,train,[9],1,negative,that's how i used to feel but contracting oneitis added a heaping shitpile of loneliness and agony on top
+that was a horrible fix,14,edzbvwx,train,[14],1,negative,that was a horrible fix
+I can’t imagine being this retired,9,ee36r7p,train,[9],1,negative,i can’t imagine being this retired
+You sure its not just the host quitting which disconnects everybody? Happens all the time and its incredibly frustrating.,2,eedieuf,train,[2],1,negative,you sure its not just the host quitting which disconnects everybody? happens all the time and its incredibly frustrating.
+Fuck taking the high road. If I’m [NAME] I’m blasting the officials when I speak to the media.,2,eektyg0,train,[2],1,negative,fuck taking the high road. if i’m [name] i’m blasting the officials when i speak to the media.
+That troll and his Kotaku cronies have no shame. None at all.,3,ef8ty60,train,[3],1,negative,that troll and his kotaku cronies have no shame. none at all.
+BEHOLD THE GREAT GRAIN [NAME] BECKONS US TO ITS CHAMBER! FOLLOW ME MY FELLOW BIRDS INTO THE ABYSS!,2,edttxtt,train,[2],1,negative,behold the great grain [name] beckons us to its chamber! follow me my fellow birds into the abyss!
+[NAME] yer fucked.,3,edz2837,train,[3],1,negative,[name] yer fucked.
+I blame [NAME] for this series of unfortunate events,3,ed9zt7y,train,[3],1,negative,i blame [name] for this series of unfortunate events
+Your 17. End of conversation. You don’t love him,10,eddf5dw,train,[10],1,negative,your 17. end of conversation. you don’t love him
+Our performance was an embarrassment and should never have happened. It's a bottom of the league style performance against top.,12,ed6d5zv,train,[12],1,negative,our performance was an embarrassment and should never have happened. it's a bottom of the league style performance against top.
+"Are you replying to something in particular, because what you stated is so obvious I would hope it need not be said on a science thread.",10,ee3dshg,train,[10],1,negative,"are you replying to something in particular, because what you stated is so obvious i would hope it need not be said on a science thread."
+The worst is ‘get in a group with someone you don’t already know’,11,efdlram,train,[11],1,negative,the worst is ‘get in a group with someone you don’t already know’
+You’re not being used but she has no right to tell you what to do with your money.,10,eeu144c,train,[10],1,negative,you’re not being used but she has no right to tell you what to do with your money.
+Using high capital (money/picks) for 3 edge rushers would both be incredibly stupid *and* unjustifiable,10,ee0y12v,train,[10],1,negative,using high capital (money/picks) for 3 edge rushers would both be incredibly stupid *and* unjustifiable
+we are scared on /r/bengals rn,14,ed8tr4n,train,[14],1,negative,we are scared on /r/bengals rn
+[NAME] is just another millionaire taking advantage of dumb people.,3,eed6gi4,train,[3],1,negative,[name] is just another millionaire taking advantage of dumb people.
+And it’s super awkward with someone you barely know.,12,ee1o4hg,train,[12],1,negative,and it’s super awkward with someone you barely know.
+"These stupid fucking cunts don’t even use “shade” correctly, [NAME] would toss them off the pier.",2,edcqwf9,train,[2],1,negative,"these stupid fucking cunts don’t even use “shade” correctly, [name] would toss them off the pier."
+I did not even realize he was injured...,25,ed4bn65,train,[25],1,negative,i did not even realize he was injured...
+"The US version of The Office isn’t even the best version of The Office, never mind the best comedy ever.",10,eev3ial,train,[10],1,negative,"the us version of the office isn’t even the best version of the office, never mind the best comedy ever."
+"Or, orrrrr. All Girls Poop Mindset Only video you need to naturally have confidence when you socialize All Girls ",3,efgwso6,train,[3],1,negative,"or, orrrrr. all girls poop mindset only video you need to naturally have confidence when you socialize all girls"
+So creepy. Made me check my locks.,"3,11",eeobxoc,test,"[3, 11]",2,negative,so creepy. made me check my locks.
+I don't believe they distribute to Austin.,10,ee92yhh,train,[10],1,negative,i don't believe they distribute to austin.
+"I haven’t been keeping up with MHA, but this seems like a real bad idea",10,eebf54f,dev,[10],1,negative,"i haven’t been keeping up with mha, but this seems like a real bad idea"
+I’m feeling the same about the nets and hornets. I’m only worried the hornets can’t cover,"14,19",ef6723g,train,"[14, 19]",2,negative,i’m feeling the same about the nets and hornets. i’m only worried the hornets can’t cover
+"makes no sense, troll harder",3,ef3g93b,train,[3],1,negative,"makes no sense, troll harder"
+The article didn’t use it. OP just did a bad copy paste I think.,"10,11",eeo8pgf,train,"[10, 11]",2,negative,the article didn’t use it. op just did a bad copy paste i think.
+"Poor kitty. All you can do is give her extra treats, playtime and cuddles. ",25,eew59b1,train,[25],1,negative,"poor kitty. all you can do is give her extra treats, playtime and cuddles."
+Maybe slw the fuck down eh,3,eejj1sz,train,[3],1,negative,maybe slw the fuck down eh
+"Yes,on top of that feel like vomitting,can't breathe and thinking I will faint.",14,eexyvx1,train,[14],1,negative,"yes,on top of that feel like vomitting,can't breathe and thinking i will faint."
+Oh I wasn't offended. ITA with you on the rest.,10,edarftv,test,[10],1,negative,oh i wasn't offended. ita with you on the rest.
+Star Wars fans? Backlash? Nah.,10,eepaf6z,train,[10],1,negative,star wars fans? backlash? nah.
+Such a sad way to think of life all because these people believe there's something greater than this.,25,eec1mzh,train,[25],1,negative,such a sad way to think of life all because these people believe there's something greater than this.
+Great fucking game for [NAME]. And I can't believe some people are trying to hate on him for one TOV in the 4th. This fan base smh,3,ee3eg4q,train,[3],1,negative,great fucking game for [name]. and i can't believe some people are trying to hate on him for one tov in the 4th. this fan base smh
+by the time I found it was a delay it was too late to go back to bed but I didn't have enough time to do anything fun,10,eev464g,train,[10],1,negative,by the time i found it was a delay it was too late to go back to bed but i didn't have enough time to do anything fun
+I watched a video about fake makeup having rat piss in it. No thank you,11,eec1lu7,train,[11],1,negative,i watched a video about fake makeup having rat piss in it. no thank you
+Market ≠ Capitalism Just because something operates within the Capitalist system doesn't make it Capitalist. Just because [NAME] was (supposedly) elected didn't make him democratic,10,edm8tm6,test,[10],1,negative,market ≠ capitalism just because something operates within the capitalist system doesn't make it capitalist. just because [name] was (supposedly) elected didn't make him democratic
+Fuck these calls,2,eeerkcs,train,[2],1,negative,fuck these calls
+"They’re also communist, so that puts them above their reproach","9,10",eduegvg,train,"[9, 10]",2,negative,"they’re also communist, so that puts them above their reproach"
+WAIT IS THIS FUCKING LOSS!?!,2,edk7yi3,train,[2],1,negative,wait is this fucking loss!?!
+malicious intentions? what are you talking about?,14,eea24ox,dev,[14],1,negative,malicious intentions? what are you talking about?
+"Has to be [NAME] doesn't it? 3 [NAME] in the squad with another on trial, plus they're pretty shit this season.",3,edp6v95,dev,[3],1,negative,"has to be [name] doesn't it? 3 [name] in the squad with another on trial, plus they're pretty shit this season."
+"I WILL NOT OBEY THAT ORDER, GENERAL! ",2,eehtxf3,train,[2],1,negative,"i will not obey that order, general!"
+I still gotta watch the last one. ☹,"9,25",ee5un57,dev,"[9, 25]",2,negative,i still gotta watch the last one. ☹
+Contracts & money in rtts mean absolutely nothing. Just one of the many missed opportunities year after year,"9,10",ed8t779,dev,"[9, 10]",2,negative,contracts & money in rtts mean absolutely nothing. just one of the many missed opportunities year after year
+Our soil needs the help! That would be a really unpleasant job.,9,ed9h1fn,test,[9],1,negative,our soil needs the help! that would be a really unpleasant job.
+How did this get upvoted? This is patently false.,10,ef4lsqd,train,[10],1,negative,how did this get upvoted? this is patently false.
+You don’t understand the design of our government.,10,edbc6vs,dev,[10],1,negative,you don’t understand the design of our government.
+Who the fuck leaves a hot iron on the couch,2,efezq16,train,[2],1,negative,who the fuck leaves a hot iron on the couch
+"No, but when you're family sees, like, 12 books of it, it can certainly make things awkward.",12,edrhrs3,dev,[12],1,negative,"no, but when you're family sees, like, 12 books of it, it can certainly make things awkward."
+I don't see how my reply was whataboutism when my point of contention is directly related to the point.,10,edro5hd,train,[10],1,negative,i don't see how my reply was whataboutism when my point of contention is directly related to the point.
+You sure seem angry. #itwillbeokay,3,edrk5we,test,[3],1,negative,you sure seem angry. #itwillbeokay
+Take the child from them! Wtf? Theyre so dumb. You always secure the kids seat!,"3,11",ee48jrx,train,"[3, 11]",2,negative,take the child from them! wtf? theyre so dumb. you always secure the kids seat!
+I doubt [NAME] could do make up as well as a drag queen. He's not really good at anything.,10,ee0ww8s,train,[10],1,negative,i doubt [name] could do make up as well as a drag queen. he's not really good at anything.
+Only an idiot would visit places like China or NK. Arbitrary abductions and detentions against foreigners have happened for a long time now.,3,edt4yhh,train,[3],1,negative,only an idiot would visit places like china or nk. arbitrary abductions and detentions against foreigners have happened for a long time now.
+It’s more like a bunch of vaguely veiled racists and sexists and MAGAtards. Unless that’s what you consider “good.”,11,ef9cy2a,dev,[11],1,negative,it’s more like a bunch of vaguely veiled racists and sexists and magatards. unless that’s what you consider “good.”
+"Being a nice, interesting person has helped me get a lot of friends but hasn't really gotten me anywhere with regards to women. ",9,ed74vra,test,[9],1,negative,"being a nice, interesting person has helped me get a lot of friends but hasn't really gotten me anywhere with regards to women."
+This is the worst advice I've ever read. You should be ashamed for posting it.,11,eecpfdu,train,[11],1,negative,this is the worst advice i've ever read. you should be ashamed for posting it.
+(Stupid) * (how many times you think you can pull it off without getting caught ),"2,3",eerau8h,dev,"[2, 3]",2,negative,(stupid) * (how many times you think you can pull it off without getting caught )
+It’s a shame that the name of the man doing the kicking is lost to history.,9,edcye4p,train,[9],1,negative,it’s a shame that the name of the man doing the kicking is lost to history.
+But it literally had. Her name on it. Kids are so fucking stupid.,3,edmgs7m,train,[3],1,negative,but it literally had. her name on it. kids are so fucking stupid.
+This is terrible,14,edk0zqb,train,[14],1,negative,this is terrible
+Sad/Sweet for her to put in the effort to fake it!,25,ee18hoz,train,[25],1,negative,sad/sweet for her to put in the effort to fake it!
+Intolerance of intolerance isn't intolerant my dude,3,edptvcg,train,[3],1,negative,intolerance of intolerance isn't intolerant my dude
+"the original concern was about one particular type of vaccine, not all vaccinations.",10,ef3ygt0,train,[10],1,negative,"the original concern was about one particular type of vaccine, not all vaccinations."
+"Also technically wrong, it would be last year but not a year ago.",10,ed3sfgj,train,[10],1,negative,"also technically wrong, it would be last year but not a year ago."
+"I was quoting him. He wanted an ""outsider rich business type"", piss off",2,ee9ycti,train,[2],1,negative,"i was quoting him. he wanted an ""outsider rich business type"", piss off"
+And they could have kids... yeah sorry. I’m dumb,24,ee5am92,train,[24],1,negative,and they could have kids... yeah sorry. i’m dumb
+A lot of things men do *isn't* sexual harassment no matter how you feel about it.,10,ee8epca,train,[10],1,negative,a lot of things men do *isn't* sexual harassment no matter how you feel about it.
+I almost felt sorry for him. Almost.,24,ef5fe3d,train,[24],1,negative,i almost felt sorry for him. almost.
+What the fuck who likes cold,2,eeyr9at,train,[2],1,negative,what the fuck who likes cold
+The second half of the game was a big disappointment for me. I really wish they kept the family around for much longer.,9,ef80ro5,train,[9],1,negative,the second half of the game was a big disappointment for me. i really wish they kept the family around for much longer.
+Captain you ARE wrong. You’re wrong nooption to argue. I have the final rule ! Nope not gonna listen.,10,efbgrsd,train,[10],1,negative,captain you are wrong. you’re wrong nooption to argue. i have the final rule ! nope not gonna listen.
+I can’t translate /s to Texan speak well and forgot so my apologies y’all :),25,eejysos,train,[25],1,negative,i can’t translate /s to texan speak well and forgot so my apologies y’all :)
+"The 5 days got an audible ""[NAME]"" out of me. That's terrifying. ",14,ed8wsri,train,[14],1,negative,"the 5 days got an audible ""[name]"" out of me. that's terrifying."
+"Considered going for the 1st time this year, then I see all the ads targeting kids specifically. Feels weird as a 26 year old seeing all this..","3,11",ee73rj7,train,"[3, 11]",2,negative,"considered going for the 1st time this year, then i see all the ads targeting kids specifically. feels weird as a 26 year old seeing all this.."
+Cant talk about the a***a,3,efgvmcd,train,[3],1,negative,cant talk about the a***a
+"you forgot miracle, fake fan",3,eeqzfu4,train,[3],1,negative,"you forgot miracle, fake fan"
+I always get concerned when I see Nono standing at the stove or being instructed to pick Milania up from demon spawn practice.,19,eetckus,train,[19],1,negative,i always get concerned when i see nono standing at the stove or being instructed to pick milania up from demon spawn practice.
+I get scared just reading your flair,14,edx3px0,dev,[14],1,negative,i get scared just reading your flair
+Soooo.... He basically just admitted he didn’t get his kid shit for Christmas. What a fucking asshole!,"2,3,9",ed2itz2,train,"[2, 3, 9]",3,negative,soooo.... he basically just admitted he didn’t get his kid shit for christmas. what a fucking asshole!
+All I ask is to not embarrass us on National TV like they did against Philly.,12,edoqtx9,train,[12],1,negative,all i ask is to not embarrass us on national tv like they did against philly.
+Lol definitely not,10,eekpx4d,dev,[10],1,negative,lol definitely not
+Sorry but imma hit you with a fat (X),24,ee76owf,train,[24],1,negative,sorry but imma hit you with a fat (x)
+Download it again.,3,ef4jqg0,test,[3],1,negative,download it again.
+"You’re an animal, and you deserve all the shame/repercussions you get.",2,eem7r6s,train,[2],1,negative,"you’re an animal, and you deserve all the shame/repercussions you get."
+Politics in the KRG are some of the dumbest and most petty of the Middle East.,3,edkhusk,train,[3],1,negative,politics in the krg are some of the dumbest and most petty of the middle east.
+damn those unlimited lorries. Must be in a hurry to get back to Cork.,3,eeohx5g,train,[3],1,negative,damn those unlimited lorries. must be in a hurry to get back to cork.
+This is not looking good for China's typical method of say whatever the other side wants to hear then do nothing.,10,eerk74f,dev,[10],1,negative,this is not looking good for china's typical method of say whatever the other side wants to hear then do nothing.
+Unemployment was also significantly higher at the end of Old Labours tenure than at the beginning. Yet nobody remembers that.,"2,3",eekzzm0,train,"[2, 3]",2,negative,unemployment was also significantly higher at the end of old labours tenure than at the beginning. yet nobody remembers that.
+A few years ago a lot of shows tried to do a “second screen experience”. It didn’t work and died a quiet death.,9,ef56vdl,train,[9],1,negative,a few years ago a lot of shows tried to do a “second screen experience”. it didn’t work and died a quiet death.
+I'm NoT LiKe ThOsE oThEr DeSiS.,10,edsdnnp,train,[10],1,negative,i'm not like those other desis.
+- But mom! I don’t wanna go to school today! - You’re going little shit.,"2,3,10",efc4l4m,train,"[2, 3, 10]",3,negative,- but mom! i don’t wanna go to school today! - you’re going little shit.
+Sorry about that! Edited with the addition of those details.,24,eemf4da,dev,[24],1,negative,sorry about that! edited with the addition of those details.
+"Same, also no parking so they need to pull in the busy road outside my house. They must hate me.",12,eefxv5d,train,[12],1,negative,"same, also no parking so they need to pull in the busy road outside my house. they must hate me."
+"Im at the game,somebody please put me out of my misery ",25,edm6gdi,train,[25],1,negative,"im at the game,somebody please put me out of my misery"
+The highest rate of eating disorder in men is binge eating disorder... I fail to see how a pressure to l ok good causes binge eating disorder,9,ee77wjf,train,[9],1,negative,the highest rate of eating disorder in men is binge eating disorder... i fail to see how a pressure to l ok good causes binge eating disorder
+"Can we ban posts about him now he's a predator? It just makes me sad now, Idk about anyone else",25,edh39ib,train,[25],1,negative,"can we ban posts about him now he's a predator? it just makes me sad now, idk about anyone else"
+"Stop master debating, you are making a fool out of yourself. It's concerning.",3,ed8bpht,train,[3],1,negative,"stop master debating, you are making a fool out of yourself. it's concerning."
+It creates perverse incentives. Allow underpaid prison labour and suddenly you've an incentive towards exploiting your prison population rather than rehabilitating them.,3,ee0gh2n,train,[3],1,negative,it creates perverse incentives. allow underpaid prison labour and suddenly you've an incentive towards exploiting your prison population rather than rehabilitating them.
+"Bay Area, sorry ;D",24,edq4d1u,train,[24],1,negative,"bay area, sorry ;d"
+You mean 0.08 - at 0.8 you'd be dead about twice over,"14,19",efei4gm,dev,"[14, 19]",2,negative,you mean 0.08 - at 0.8 you'd be dead about twice over
+It's too bad that you think helping out the less fortunate is sad and make a joke about it . People like you are the problem.,3,edxzmzw,test,[3],1,negative,it's too bad that you think helping out the less fortunate is sad and make a joke about it . people like you are the problem.
+"That's awful. I'm glad [NAME] doing better, but he might have serious trust issues for life. ",11,eeye1pi,train,[11],1,negative,"that's awful. i'm glad [name] doing better, but he might have serious trust issues for life."
+This probably not a good file to keep on your phone if you are accessing this from within...,3,efcrnsj,train,[3],1,negative,this probably not a good file to keep on your phone if you are accessing this from within...
+The self righteous feel no shame,3,edl9gx4,test,[3],1,negative,the self righteous feel no shame
+This is bloody disgusting.,"2,11",effewtl,test,"[2, 11]",2,negative,this is bloody disgusting.
+"Man'. The point became invalid once the school yard name calling came out. And, 'this year'. It's only January.",3,eehzz4c,train,[3],1,negative,"man'. the point became invalid once the school yard name calling came out. and, 'this year'. it's only january."
+Fuuuuck. I am so angry that this can even happen.,2,eeomm4p,train,[2],1,negative,fuuuuck. i am so angry that this can even happen.
+"It was a terrible, terrible thing to do. He did every day of his time for it, has expressed regret, and has not repeated it.",14,ee2bd7a,test,[14],1,negative,"it was a terrible, terrible thing to do. he did every day of his time for it, has expressed regret, and has not repeated it."
+"She later drunkenly slipped on her puddle, fell onto the tracks, and was run over. RIP",25,edkxibc,dev,[25],1,negative,"she later drunkenly slipped on her puddle, fell onto the tracks, and was run over. rip"
+Society sucks. I don't even consider myself a part of society.,3,efdz522,train,[3],1,negative,society sucks. i don't even consider myself a part of society.
+"Guilty Gear actually did that before with Guilty Gear Isuka. It was, uh...not good. Really fuck-awful, actually. ",10,ee2v1cy,train,[10],1,negative,"guilty gear actually did that before with guilty gear isuka. it was, uh...not good. really fuck-awful, actually."
+Wow dude get a life and stop digging through my comments trying to pick a fight like a belligerent moron.,2,ef3v6nl,train,[2],1,negative,wow dude get a life and stop digging through my comments trying to pick a fight like a belligerent moron.
+That's no excuse.,10,edtw3zw,train,[10],1,negative,that's no excuse.
+What rights do men have that women don't in the west? Damn.,3,eemkx7a,dev,[3],1,negative,what rights do men have that women don't in the west? damn.
+Nobody is shaming them for trying to stop article 13. Youtube is being shamed for being hypocrites.,12,ee1s5s2,train,[12],1,negative,nobody is shaming them for trying to stop article 13. youtube is being shamed for being hypocrites.
+You look like a bear.... An ugly cartoon bear,"10,11",ee36y33,train,"[10, 11]",2,negative,you look like a bear.... an ugly cartoon bear
+"Same here man, terrible feeling",14,edyjq3l,train,[14],1,negative,"same here man, terrible feeling"
+So unsatisfying that it didn’t end with a pit maneuver.,9,eder8d1,train,[9],1,negative,so unsatisfying that it didn’t end with a pit maneuver.
+Hate people like this,3,eeq7x6n,train,[3],1,negative,hate people like this
+"My friend on PS4 said that if you don’t stay to kill the bear, you can’t kill it.",2,ed1qxvg,train,[2],1,negative,"my friend on ps4 said that if you don’t stay to kill the bear, you can’t kill it."
+Yes that was abuse.,2,eff15gg,train,[2],1,negative,yes that was abuse.
+They come to your house and rob you at gun point. Be honest. What are some ways that this could be resolved?,14,eew12xl,train,[14],1,negative,they come to your house and rob you at gun point. be honest. what are some ways that this could be resolved?
+"""Moose killed my parents.""",2,ed3iidx,test,[2],1,negative,"""moose killed my parents."""
+Mr. [NAME]! Nooooo!,10,ef0he5j,train,[10],1,negative,mr. [name]! nooooo!
+yesterday was a fucking travesty to the game of basketball,2,edlsfdf,train,[2],1,negative,yesterday was a fucking travesty to the game of basketball
+I’m going to die right now I’m so scared tears and snot everywhere,14,ed9s8qe,test,[14],1,negative,i’m going to die right now i’m so scared tears and snot everywhere
+Ya i hate to talk bad about don’t but they should get the sticks out of their butts and make smarter decisions for their community,2,ed8c58h,train,[2],1,negative,ya i hate to talk bad about don’t but they should get the sticks out of their butts and make smarter decisions for their community
+I literally cried out IS THAT MATT BERRY?!?!?!?!?!,25,edxoipc,test,[25],1,negative,i literally cried out is that matt berry?!?!?!?!?!
+*losing hope Loose is what your mom is,25,edd4bg5,train,[25],1,negative,*losing hope loose is what your mom is
+I hate waking up. Being asleep doesn’t last long enough. Being asleep is so peaceful.,2,eeyj6hn,train,[2],1,negative,i hate waking up. being asleep doesn’t last long enough. being asleep is so peaceful.
+Definitely not a dead human body. He’s probably just a weird dude that has some weird thing in his room that smells terrible.,10,edx69m2,train,[10],1,negative,definitely not a dead human body. he’s probably just a weird dude that has some weird thing in his room that smells terrible.
+"BOUNDARIES. have some boundaries. say no. don't go. this is frustrating to read, honestly. don't do things that you hate doing.",2,ee9wkpl,test,[2],1,negative,"boundaries. have some boundaries. say no. don't go. this is frustrating to read, honestly. don't do things that you hate doing."
+Sorry for your loss. Thoughts and prayers.,24,ee65vbi,train,[24],1,negative,sorry for your loss. thoughts and prayers.
+Show him how hilarious season 1 and 2 of Family Guy is. Then show him how incredibly stupid the rest of the series is.,3,efc7vlp,train,[3],1,negative,show him how hilarious season 1 and 2 of family guy is. then show him how incredibly stupid the rest of the series is.
+You have been banned from the mickey mouse clubhouse for inappropriate behavior,12,edvsznx,train,[12],1,negative,you have been banned from the mickey mouse clubhouse for inappropriate behavior
+“Game 7” Unfortunately we’ll never get there.,9,eezee55,dev,[9],1,negative,“game 7” unfortunately we’ll never get there.
+"Guys it's a dril tweet, false alarm",3,eei75jn,train,[3],1,negative,"guys it's a dril tweet, false alarm"
+>Teamates lap ruin Omg nothing makes me so angry same as running towards the hook or gen with the killer behind. Run somewhere else!,2,efcb5ft,train,[2],1,negative,>teamates lap ruin omg nothing makes me so angry same as running towards the hook or gen with the killer behind. run somewhere else!
+">The Charisma Myth"" It's bullshit too.",2,ee3squj,train,[2],1,negative,">the charisma myth"" it's bullshit too."
+"Utah is terrible, I hated driving through there at night",2,ef13ys5,train,[2],1,negative,"utah is terrible, i hated driving through there at night"
+Me fail English?! That's unpossible!,3,eejdc1n,dev,[3],1,negative,me fail english?! that's unpossible!
+"And yet he's still plummeting in popularity, even now. No he aint babe.",10,efgnc9w,train,[10],1,negative,"and yet he's still plummeting in popularity, even now. no he aint babe."
+Oh. Much less exciting than the edit. We live inside the fungus.,"9,11",edgd39v,train,"[9, 11]",2,negative,oh. much less exciting than the edit. we live inside the fungus.
+It dulls the pain,19,ed4kt82,train,[19],1,negative,it dulls the pain
+Aghh bacon is actually the worst. The smell of it is soo disgusting you can smell the dirtiness,11,eez91pn,train,[11],1,negative,aghh bacon is actually the worst. the smell of it is soo disgusting you can smell the dirtiness
+What? I don’t just want to sleep with him. I want more idk... I value myself,10,edozzab,train,[10],1,negative,what? i don’t just want to sleep with him. i want more idk... i value myself
+I’m pregnant and my dog is with my parents across the country while we renovate. The feels were too much 😭,25,ef7vn5e,train,[25],1,negative,i’m pregnant and my dog is with my parents across the country while we renovate. the feels were too much 😭
+I’ll just take this as an apology and bid you farewell AM x,24,eddudp2,train,[24],1,negative,i’ll just take this as an apology and bid you farewell am x
+Dude that looks like some sh*t out of a James Bond movie!,9,eebsnp0,train,[9],1,negative,dude that looks like some sh*t out of a james bond movie!
+It usually comes out after people catch me dissociating.,25,eea5qy1,train,[25],1,negative,it usually comes out after people catch me dissociating.
+"[NAME], feel bad for that streamer, everyone has their moments on this game, it’s understandable","9,25",edlmw9o,train,"[9, 25]",2,negative,"[name], feel bad for that streamer, everyone has their moments on this game, it’s understandable"
+Nailed it! I'm sorry you've had to deal with it. This whole mess sounds awful.,24,eeaddpy,train,[24],1,negative,nailed it! i'm sorry you've had to deal with it. this whole mess sounds awful.
+"The amount of times this happened during the first tides of war event, smh.",9,eeazrfg,train,[9],1,negative,"the amount of times this happened during the first tides of war event, smh."
+Yeah I've noticed that. I probably give off Aspie traits to NTs but Aspie like traits bug me,"3,10",edxpqe5,train,"[3, 10]",2,negative,yeah i've noticed that. i probably give off aspie traits to nts but aspie like traits bug me
+Lindt don’t fuck about,2,edijdg8,train,[2],1,negative,lindt don’t fuck about
+Putting any human on the same level as [NAME] is sacrilegious and you should be ashamed for spreading such blasphemy.,"2,3",eehny6l,train,"[2, 3]",2,negative,putting any human on the same level as [name] is sacrilegious and you should be ashamed for spreading such blasphemy.
+Apparently not successfully.,9,ef4703k,train,[9],1,negative,apparently not successfully.
+"Is that [NAME] as the commentator? EDIT: just finished the video, feel stupid now",3,ed6vnkm,test,[3],1,negative,"is that [name] as the commentator? edit: just finished the video, feel stupid now"
+"[NAME] “ I’m afraid if I don’t have money she’ll leave me”. Yuh, you’re exactly right [NAME].",14,edv86r5,train,[14],1,negative,"[name] “ i’m afraid if i don’t have money she’ll leave me”. yuh, you’re exactly right [name]."
+"Yes! My SO does that, unfortunately the requirements are stricter and I can't :(",9,edoerl4,test,[9],1,negative,"yes! my so does that, unfortunately the requirements are stricter and i can't :("
+"They have a huge problem with rich freaks diddling kids, that's pretty libertarian.",3,ef3xkza,test,[3],1,negative,"they have a huge problem with rich freaks diddling kids, that's pretty libertarian."
+I'm not crying... you're crying!,2,ednhzvx,train,[2],1,negative,i'm not crying... you're crying!
+"You're not, because I don't either. But I can still search Twitter. You know what else I found? Your evidence was deleted.",10,edqbzh7,train,[10],1,negative,"you're not, because i don't either. but i can still search twitter. you know what else i found? your evidence was deleted."
+Immigrant children dying in state camps? Horrible. Healthcare for the poor and eldery? Also horrible! Got it.,9,edjhydl,train,[9],1,negative,immigrant children dying in state camps? horrible. healthcare for the poor and eldery? also horrible! got it.
+"If you take that line, any excess money you have is immoral. Tough line to tow.",10,eczp2oc,train,[10],1,negative,"if you take that line, any excess money you have is immoral. tough line to tow."
+"Reject your humanity voluntarily and put the pure hatred, lack of moral, sociopathy and sadistic altitude inside of your soul with no way to turn back.","2,10",ef5vr19,train,"[2, 10]",2,negative,"reject your humanity voluntarily and put the pure hatred, lack of moral, sociopathy and sadistic altitude inside of your soul with no way to turn back."
+For sure...sometimes I feel like I will just evaporate into nothingness as the stranger in the mirror looks on.,25,ef4b8oj,train,[25],1,negative,for sure...sometimes i feel like i will just evaporate into nothingness as the stranger in the mirror looks on.
+I see BOTW and now I'm waiting for a group of grown men to watch shitty old movies.,3,ee1jcry,train,[3],1,negative,i see botw and now i'm waiting for a group of grown men to watch shitty old movies.
+"I'm sorry, but that poor kitty looks miserable.","24,25",eejtjcp,train,"[24, 25]",2,negative,"i'm sorry, but that poor kitty looks miserable."
+Because sloppy seconds is a childish concept and I dont see bargain basement girls.,"3,10",eeqinhr,train,"[3, 10]",2,negative,because sloppy seconds is a childish concept and i dont see bargain basement girls.
+"People who WANT a border wall: idiots, racists.",2,eevmuj9,train,[2],1,negative,"people who want a border wall: idiots, racists."
+If somebody is fundamentally unsocialized chances are they behave socially inappropriate in more than one situation,10,ee3i7ok,train,[10],1,negative,if somebody is fundamentally unsocialized chances are they behave socially inappropriate in more than one situation
+ONLY FUCKING MERRILL WOULD MISS THAT,2,eetpujx,train,[2],1,negative,only fucking merrill would miss that
+It wasnt a terrible idea until [NAME] got injured and [NAME] got complacent,9,eehvvh4,train,[9],1,negative,it wasnt a terrible idea until [name] got injured and [name] got complacent
+I actually did have a girl a few towns away in a different school and no one knew her. No one believed me at first :(,9,ee1uit6,train,[9],1,negative,i actually did have a girl a few towns away in a different school and no one knew her. no one believed me at first :(
+Showering with someone feels more intimate than sex for me...and I don't like it.,10,eegc7bt,train,[10],1,negative,showering with someone feels more intimate than sex for me...and i don't like it.
+"Winnipeg Jets regularly have whiteouts, though I don't believe anyone paints themselves.",10,eer7jus,train,[10],1,negative,"winnipeg jets regularly have whiteouts, though i don't believe anyone paints themselves."
+I don't even wear a shirt in the day around the house. Way too hot.,3,eeoaxq2,train,[3],1,negative,i don't even wear a shirt in the day around the house. way too hot.
+More like thinks it's a pipe dream that isn't really worth talking about.,3,ed7pf30,dev,[3],1,negative,more like thinks it's a pipe dream that isn't really worth talking about.
+"Sorry for late reply Rosetta is an actual name, it is different than Noctis, Rosetta doesn't hit you like a cricket bat when you hear it.",24,ee0pqbw,train,[24],1,negative,"sorry for late reply rosetta is an actual name, it is different than noctis, rosetta doesn't hit you like a cricket bat when you hear it."
+Of course it bothers you. She just admitted that something inconsequential to your relationship would be a dealbreaker.,9,edgn21p,train,[9],1,negative,of course it bothers you. she just admitted that something inconsequential to your relationship would be a dealbreaker.
+"""Talk about vaccines again and your next shot will be from my gun... of crystals bathed in essential oils""",2,ef3k52o,train,[2],1,negative,"""talk about vaccines again and your next shot will be from my gun... of crystals bathed in essential oils"""
+I'm fully erect tho and I still don't like them,10,edfi3jv,train,[10],1,negative,i'm fully erect tho and i still don't like them
+It's a shame that so many experimental psychology studies are still using such dubious statistical practices.,11,edjy3dh,train,[11],1,negative,it's a shame that so many experimental psychology studies are still using such dubious statistical practices.
+No... that's literally our first rule.,10,eeifmxg,train,[10],1,negative,no... that's literally our first rule.
+Hmm... I don't think EPCOR is the reason the oilers suck,10,eesevbh,train,[10],1,negative,hmm... i don't think epcor is the reason the oilers suck
+"like I said, it's painful.",25,ed86wsu,dev,[25],1,negative,"like i said, it's painful."
+damnit i've been enjoying the mutual pisstaking with my Swedish mate,3,eecrvgz,train,[3],1,negative,damnit i've been enjoying the mutual pisstaking with my swedish mate
+"says you, too bad you're totally wrong.",10,ee3o76x,test,[10],1,negative,"says you, too bad you're totally wrong."
+"As a lifelong single person, [NAME] offends me. Feels like I'm apart of some demographic that they can live without :(",9,edw8b9h,test,[9],1,negative,"as a lifelong single person, [name] offends me. feels like i'm apart of some demographic that they can live without :("
+"I mean this in the least creepy way possible, tell me how it works out NO DETAILS PLEASE GOD NO",14,edqs4tt,train,[14],1,negative,"i mean this in the least creepy way possible, tell me how it works out no details please god no"
+Gotta keep losing to make sure 5th is our worst case scenario,3,ef86fm9,test,[3],1,negative,gotta keep losing to make sure 5th is our worst case scenario
+"For real though, I do apologize. That's a bad run of luck for sure, it's such a rare syndrome ","11,24",ednzn5f,train,"[11, 24]",2,negative,"for real though, i do apologize. that's a bad run of luck for sure, it's such a rare syndrome"
+I always cry when [NAME] is on screen.,25,ef828mn,train,[25],1,negative,i always cry when [name] is on screen.
+I bring great shame on my family with my poops. If only I had the will of dear god emperor [NAME] to halt my poops indefinitely like is able.,"12,24",ef9w9uh,dev,"[12, 24]",2,negative,i bring great shame on my family with my poops. if only i had the will of dear god emperor [name] to halt my poops indefinitely like is able.
+"Yeah, this seems weird to me, too.",3,edngdyn,dev,[3],1,negative,"yeah, this seems weird to me, too."
+"No, I prefer having a forest",10,ee7y1ba,train,[10],1,negative,"no, i prefer having a forest"
+It’s pretty cringe,14,edcltt8,train,[14],1,negative,it’s pretty cringe
+"Most people don't know the first thing about [NAME], so unsurprising.",3,eertojl,train,[3],1,negative,"most people don't know the first thing about [name], so unsurprising."
+That's one of the only times I've ever felt bad for [NAME]. He was relentless and would not let it go!,25,eedj3c3,train,[25],1,negative,that's one of the only times i've ever felt bad for [name]. he was relentless and would not let it go!
+No you are providing more than enough evidence. Post histories do exist. Now fuck off.,2,ee2rrgs,test,[2],1,negative,no you are providing more than enough evidence. post histories do exist. now fuck off.
+the negative connotation of eugenics is allowing dysgenics which is a far worse fate for humanity,9,ef7t1g4,train,[9],1,negative,the negative connotation of eugenics is allowing dysgenics which is a far worse fate for humanity
+I can see why! I would totally be offended too!,3,efhcm78,train,[3],1,negative,i can see why! i would totally be offended too!
+"yeah [NAME] can eat glass, that guy fuckin sucks","2,3",eenftjo,train,"[2, 3]",2,negative,"yeah [name] can eat glass, that guy fuckin sucks"
+What a horseshit response,"3,11",edwijml,test,"[3, 11]",2,negative,what a horseshit response
+I was so worried for the kitty the whole story.,19,ef8xs8r,train,[19],1,negative,i was so worried for the kitty the whole story.
+Confronting people with footage from slaughter houses is a horrible thing to do in my opinion.,3,ed02kga,train,[3],1,negative,confronting people with footage from slaughter houses is a horrible thing to do in my opinion.
+"True, I misread the post and thought it was applying it to on-field performance. My apologies.",24,eedw5gi,train,[24],1,negative,"true, i misread the post and thought it was applying it to on-field performance. my apologies."
+You mean defy their nation's people and f*ck them over.,2,eczhm1p,dev,[2],1,negative,you mean defy their nation's people and f*ck them over.
+Hostile ? I disagree.,10,eedbnbg,train,[10],1,negative,hostile ? i disagree.
+Because of this bad situation some people are afraid of becoming youtubers because of this,14,ed99kw8,test,[14],1,negative,because of this bad situation some people are afraid of becoming youtubers because of this
+yup - he threw [NAME] under the bus with no guilt,"2,3",ee95183,train,"[2, 3]",2,negative,yup - he threw [name] under the bus with no guilt
+This is the worst take I have ever heard on cooking ever.,11,eevmp24,test,[11],1,negative,this is the worst take i have ever heard on cooking ever.
+"Oh damn, it’s gonna hunt me down. ",2,efbinm8,train,[2],1,negative,"oh damn, it’s gonna hunt me down."
+But it's still raping infantry. The case rounds OHK infantry up close. It's just horrendously weak against planes now...,3,eehmyk3,train,[3],1,negative,but it's still raping infantry. the case rounds ohk infantry up close. it's just horrendously weak against planes now...
+"C'mon baby, C'MON DEEP SHIT",2,edzn1tg,train,[2],1,negative,"c'mon baby, c'mon deep shit"
+A new mattress if you can swing it. Company provided mattresses are typically pretty garbage.,11,edmbbtn,train,[11],1,negative,a new mattress if you can swing it. company provided mattresses are typically pretty garbage.
+I hate that this is true. Some of these offices are such a pain to find and cash tips are never part of the equation,3,edkc9pi,train,[3],1,negative,i hate that this is true. some of these offices are such a pain to find and cash tips are never part of the equation
+"If you don't patent, then don't complain",10,edjzzc1,train,[10],1,negative,"if you don't patent, then don't complain"
+Men are the worst.,2,edghuit,test,[2],1,negative,men are the worst.
+They probably died anyways,16,efe08k4,dev,[16],1,negative,they probably died anyways
+"Dude was posting about the score, as-in, “are you kidding me, we lost to the kings at home on a last second shot”",9,eeiyfbf,dev,[9],1,negative,"dude was posting about the score, as-in, “are you kidding me, we lost to the kings at home on a last second shot”"
+Fear mongering.,14,ee1vtaq,train,[14],1,negative,fear mongering.
+"I know, right? I mean I liked Le Tigre, but this is just damn embarassing.",12,eesxxeu,dev,[12],1,negative,"i know, right? i mean i liked le tigre, but this is just damn embarassing."
+Wimbledon’s instagram posted about [NAME] and his relationship with the Open and I ended up crying. Not ready for him to hang it up,25,ee1g43y,train,[25],1,negative,wimbledon’s instagram posted about [name] and his relationship with the open and i ended up crying. not ready for him to hang it up
+Am I wrong? So many people from NY say it's really gone downhill. Doesn't mean I don't like public transportation,"3,10",eejc5xv,train,"[3, 10]",2,negative,am i wrong? so many people from ny say it's really gone downhill. doesn't mean i don't like public transportation
+I would watch that so hard. But I'm sure what's left of LuLaRoe and other MLMs will do whatever they can to stop it.,3,ef9p0ys,dev,[3],1,negative,i would watch that so hard. but i'm sure what's left of lularoe and other mlms will do whatever they can to stop it.
+>recommending Elite mode to first time players My stomach turns in disgust,11,ef65uky,train,[11],1,negative,>recommending elite mode to first time players my stomach turns in disgust
+You sound scared,14,edjwnfo,train,[14],1,negative,you sound scared
+It doesn't have to only effect one for it to affect women.,10,edm0ncx,train,[10],1,negative,it doesn't have to only effect one for it to affect women.
+"FUCK YOU CHAD, WE ARE COOL GAMERS RISE UP😎😎😎💯💯💯💯💯🔥🔥👅 BOTTOM TEXT ",2,efcv0tm,train,[2],1,negative,"fuck you chad, we are cool gamers rise up😎😎😎💯💯💯💯💯🔥🔥👅 bottom text"
+[NAME] was autistic BOOM,19,edvav98,train,[19],1,negative,[name] was autistic boom
+Shitpost from the uncultured,"2,11",ee48usj,dev,"[2, 11]",2,negative,shitpost from the uncultured
+[NAME] is worse.. [NAME] is really bad as well..,11,ee3knuq,train,[11],1,negative,[name] is worse.. [name] is really bad as well..
+Sadly you are correct.,25,eeo4mln,dev,[25],1,negative,sadly you are correct.
+"Friend of the younger sister of girl who was killed. She told me it was a bad acid trip. Very sad, family is holding a vigil tomorrow night. ",25,eezq59k,train,[25],1,negative,"friend of the younger sister of girl who was killed. she told me it was a bad acid trip. very sad, family is holding a vigil tomorrow night."
+How dare you put x on the same level as [NAME] and [NAME] [NAME] that's disgusting,11,ed6dhnx,dev,[11],1,negative,how dare you put x on the same level as [name] and [name] [name] that's disgusting
+Don't think you should be nominated for Breakout and Best of the year but whatever.,10,ef1x8ra,train,[10],1,negative,don't think you should be nominated for breakout and best of the year but whatever.
+"i disagree with that, you cant say everyone in the country does that, you dont know every [NAME] and their entire life stories stories",10,ef6t8k6,test,[10],1,negative,"i disagree with that, you cant say everyone in the country does that, you dont know every [name] and their entire life stories stories"
+GET THE FUCK OUTTA HERE RUDY,2,eeo1lya,train,[2],1,negative,get the fuck outta here rudy
+"No, I’m saying that “not getting an abortion” is the default option, and takes less deliberate effort than getting an abortion.",10,eel6gxz,train,[10],1,negative,"no, i’m saying that “not getting an abortion” is the default option, and takes less deliberate effort than getting an abortion."
+Too bad [NAME] is a bad person if abandoned and tries to kill you as well. Her singing was really nice..,10,ee87p8g,train,[10],1,negative,too bad [name] is a bad person if abandoned and tries to kill you as well. her singing was really nice..
+> It's crazy you don't understand this. i r o n y,3,ee7xyde,train,[3],1,negative,> it's crazy you don't understand this. i r o n y
+"Watch your back u/Youareapooptard, [NAME] might hunt you down and burn you alive for that relatively minor insult",2,eemt486,train,[2],1,negative,"watch your back u/youareapooptard, [name] might hunt you down and burn you alive for that relatively minor insult"
+Came here looking for the knowitall that explains the difference. Disapointed in reddit today.,9,edohqjh,train,[9],1,negative,came here looking for the knowitall that explains the difference. disapointed in reddit today.
+Not any weirder than male doctors handling women junk for centuries.,11,ed1fvvy,dev,[11],1,negative,not any weirder than male doctors handling women junk for centuries.
+Nononononononononono this is not happening,"9,10",ed4u4b8,train,"[9, 10]",2,negative,nononononononononono this is not happening
+"If I ever see that in my area, that will be a bullet to the head. Fuck Reddit's rules.",2,edvey02,test,[2],1,negative,"if i ever see that in my area, that will be a bullet to the head. fuck reddit's rules."
+My point is that they give him shit for legitimate reasons.,3,edl2yxk,train,[3],1,negative,my point is that they give him shit for legitimate reasons.
+But OP said her life is ruined because 'muricans are bad.,11,eexnf48,train,[11],1,negative,but op said her life is ruined because 'muricans are bad.
+"I am sorry that you are experiencing such deep suffering and such pain. You matter in this world, and we would all be diminished without you.","24,25",edufsbp,train,"[24, 25]",2,negative,"i am sorry that you are experiencing such deep suffering and such pain. you matter in this world, and we would all be diminished without you."
+You are one pathetic human being.,25,eertfgi,train,[25],1,negative,you are one pathetic human being.
+"I’d rather not, thank you. Seeing her play that evil emperor in that Star Wars movie was quite enough.",10,ee8gxoj,dev,[10],1,negative,"i’d rather not, thank you. seeing her play that evil emperor in that star wars movie was quite enough."
+tbh i would've guiltied but atleast they didnt lose an important TP,24,ee1sfpt,dev,[24],1,negative,tbh i would've guiltied but atleast they didnt lose an important tp
+These leaks are actually very credible. It's sad that you guys let Hate and anger blind you from enjoying the experience.,25,eezt0vb,train,[25],1,negative,these leaks are actually very credible. it's sad that you guys let hate and anger blind you from enjoying the experience.
+"He told you to handle it, you did. If he doesn't like it, he should've taken care of it.",3,edjz1ny,train,[3],1,negative,"he told you to handle it, you did. if he doesn't like it, he should've taken care of it."
+"Man, such a shame we only got three movies. They really didn't wrap up all the plotlines.","9,12",eerhtwk,dev,"[9, 12]",2,negative,"man, such a shame we only got three movies. they really didn't wrap up all the plotlines."
+"I'm not ready, I'm not ready, I'm REALLY not ready.","2,10",edv8xj0,train,"[2, 10]",2,negative,"i'm not ready, i'm not ready, i'm really not ready."
+"I am on month 9 post discard. The anxiety has lifted tremendously, and the depression is still looming but not as bad. ","19,25",eetamwr,train,"[19, 25]",2,negative,"i am on month 9 post discard. the anxiety has lifted tremendously, and the depression is still looming but not as bad."
+This sum GTA 5 type shit right here.,3,ef5819c,train,[3],1,negative,this sum gta 5 type shit right here.
+This is uncomfortably lame,11,edcmflc,dev,[11],1,negative,this is uncomfortably lame
+[NAME] and his supporters are the dumbest humans in the fucking galaxy. They should be locked up for their own safety.,2,eey2vl0,train,[2],1,negative,[name] and his supporters are the dumbest humans in the fucking galaxy. they should be locked up for their own safety.
+Greasy bastards are getting part of what they deserve. Some fines just don’t seem to be enough sometimes,2,ed46u5f,train,[2],1,negative,greasy bastards are getting part of what they deserve. some fines just don’t seem to be enough sometimes
+"All good man, I don't get the college football hate I see on here, and I hate the big ten disrespect I see everywhere. ",2,edqq2un,train,[2],1,negative,"all good man, i don't get the college football hate i see on here, and i hate the big ten disrespect i see everywhere."
+"Same, there was no thanks or consideration that they’d just given her the ‘night off’.",9,edbuowp,train,[9],1,negative,"same, there was no thanks or consideration that they’d just given her the ‘night off’."
+It’s crazy that people know this and yet rake [NAME] over the coals for not wanting to talk to [NAME].,3,ed65q3r,train,[3],1,negative,it’s crazy that people know this and yet rake [name] over the coals for not wanting to talk to [name].
+That poor janitor.,25,ef7x9uj,train,[25],1,negative,that poor janitor.
+"happened to me last week too with mango, the pods were half empty and wet. handling them made my finger tips hurt after a while",3,ee45kzr,train,[3],1,negative,"happened to me last week too with mango, the pods were half empty and wet. handling them made my finger tips hurt after a while"
+[NAME] rosenbrook? Is this woman mental. Why does she use these names?,3,ed2tja2,train,[3],1,negative,[name] rosenbrook? is this woman mental. why does she use these names?
+I can understand political acrimony but the death of humor is really disappointing. Very sad indeed.,"9,25",ee90qo7,train,"[9, 25]",2,negative,i can understand political acrimony but the death of humor is really disappointing. very sad indeed.
+I was sad to see emails from multiple downtown restaurants offering free delivery through grubhub. Deliveries are going to be brutal.,25,efbfp6i,train,[25],1,negative,i was sad to see emails from multiple downtown restaurants offering free delivery through grubhub. deliveries are going to be brutal.
+I shouldn't be tanking this much rating after even a year bro. You don't understand how bad it feels to be in this garbage elo.,3,ee1v3mc,train,[3],1,negative,i shouldn't be tanking this much rating after even a year bro. you don't understand how bad it feels to be in this garbage elo.
+I think a budget PHD or DNP would cost me 35k so not happening.,10,ediyg30,train,[10],1,negative,i think a budget phd or dnp would cost me 35k so not happening.
+"Oh sorry- to be clearer, I meant everyone not on the APP looking for a scooter will get sick of seeing random scooters. ",24,een5w36,dev,[24],1,negative,"oh sorry- to be clearer, i meant everyone not on the app looking for a scooter will get sick of seeing random scooters."
+"Conservative is massively brigaded on an hourly basis. Unfortunately, it requires strict moderation or else it is unreadable.",9,eefxn5s,test,[9],1,negative,"conservative is massively brigaded on an hourly basis. unfortunately, it requires strict moderation or else it is unreadable."
+I get migraines too and I’m sooo tired the first two days of my period,25,edq3k72,train,[25],1,negative,i get migraines too and i’m sooo tired the first two days of my period
+I don't know how everyone is falling for this lmao. Cringing a bit.,9,eeyxaw7,train,[9],1,negative,i don't know how everyone is falling for this lmao. cringing a bit.
+"She took the fucking kids, huh?",2,ed3hzi2,train,[2],1,negative,"she took the fucking kids, huh?"
+"jokic with a couple dumb arm fouls already, he seems a tad unsettled",10,ed2098z,train,[10],1,negative,"jokic with a couple dumb arm fouls already, he seems a tad unsettled"
+Oh man I feel bad now. If you find it funny than it's funny 💖 sorry,25,edqp31f,train,[25],1,negative,oh man i feel bad now. if you find it funny than it's funny 💖 sorry
+Because they want to. Why do you act like a goddamn weirdo about stuff like this?,2,ee50y9s,dev,[2],1,negative,because they want to. why do you act like a goddamn weirdo about stuff like this?
+Because there isn’t an unlimited supply of beautiful 20-year-olds.,9,edvo2jv,dev,[9],1,negative,because there isn’t an unlimited supply of beautiful 20-year-olds.
+You realize everyone sees you REEEEEEing all over the place right? You can act nonchalant all you want but obviously youre one salty sea dog,2,edt8r41,train,[2],1,negative,you realize everyone sees you reeeeeeing all over the place right? you can act nonchalant all you want but obviously youre one salty sea dog
+Obligatory fuck the dodgers,2,eelry07,train,[2],1,negative,obligatory fuck the dodgers
+I’m afraid I just blue myself,14,ef35eox,train,[14],1,negative,i’m afraid i just blue myself
+"Unfortunately for you, no one of importance cares about your absurd views. ",25,ef4n4vp,test,[25],1,negative,"unfortunately for you, no one of importance cares about your absurd views."
+This is infuriating but what’s also infuriating is missing all of our chances and players being constantly in offsides positions,2,ee0jwk1,train,[2],1,negative,this is infuriating but what’s also infuriating is missing all of our chances and players being constantly in offsides positions
+Nah let's not be those people.,10,eersreo,train,[10],1,negative,nah let's not be those people.
+same but with cats. Puppies are really high maintenance and make me angry when i have to take care of them.,2,ed1w4ql,train,[2],1,negative,same but with cats. puppies are really high maintenance and make me angry when i have to take care of them.
+The “targets” so far has been guilty.,24,edeavts,train,[24],1,negative,the “targets” so far has been guilty.
+"But tbh, i dont think i am disgusting, but my feet still get smelly after a while ",11,edwwvyl,train,[11],1,negative,"but tbh, i dont think i am disgusting, but my feet still get smelly after a while"
+"The history of horrible things the federal government has done is well documented. The same way the federal government does it, with income taxes.",14,eev2dq4,train,[14],1,negative,"the history of horrible things the federal government has done is well documented. the same way the federal government does it, with income taxes."
+"Honestly, same. I was miserable at my admin asst job.",9,edp5opu,train,[9],1,negative,"honestly, same. i was miserable at my admin asst job."
+I stopped worrying about showing vulnerability years ago but there's still nobody there.,25,ef8hho2,train,[25],1,negative,i stopped worrying about showing vulnerability years ago but there's still nobody there.
+"Yup, it was a complete waste of time.",3,eeka82u,train,[3],1,negative,"yup, it was a complete waste of time."
+I’m that skinny and have so much trouble gaining weight,25,efer6hq,train,[25],1,negative,i’m that skinny and have so much trouble gaining weight
+"Okay, I'll try to find one. Sorry about that.",24,eeqd3fs,test,[24],1,negative,"okay, i'll try to find one. sorry about that."
+im so sorry you had to go trougth that. it's a shame people are so stupid to deny someone the attention they need becouse their gender.,24,edmf0za,dev,[24],1,negative,im so sorry you had to go trougth that. it's a shame people are so stupid to deny someone the attention they need becouse their gender.
+Those are some pissed off lookin Nucks,11,ee9360m,train,[11],1,negative,those are some pissed off lookin nucks
+"So do I, but I don’t want them to be associated with government espionage and other shady shit either.",10,effgeve,train,[10],1,negative,"so do i, but i don’t want them to be associated with government espionage and other shady shit either."
+Guys who work on aircraft usually have hard time hearing. Its unavoidable.,25,eeqiawh,train,[25],1,negative,guys who work on aircraft usually have hard time hearing. its unavoidable.
+3 Hours of [NAME] pissing on the floor in public,"3,11",eezl7nv,train,"[3, 11]",2,negative,3 hours of [name] pissing on the floor in public
+Define abuse. People can down vote as they see fit but it doesn't mean it has to ruin your day.,"3,10",edks3oc,train,"[3, 10]",2,negative,define abuse. people can down vote as they see fit but it doesn't mean it has to ruin your day.
+Ah geez what a disaster if she tries this!,9,edz2fvk,train,[9],1,negative,ah geez what a disaster if she tries this!
+It's hard to make friends. :( I sit alone.,"9,25",ef5o0by,train,"[9, 25]",2,negative,it's hard to make friends. :( i sit alone.
+Day 7 is tough... Not as tough as day 15 but tough,9,edbwpn2,train,[9],1,negative,day 7 is tough... not as tough as day 15 but tough
+Talk about a fucking hot take. Quality shit posting from [NAME] (not you [NAME]).,"2,3",efcqrwl,train,"[2, 3]",2,negative,talk about a fucking hot take. quality shit posting from [name] (not you [name]).
+"Nah, reviewable offsides is pretty bad",9,edffnpq,train,[9],1,negative,"nah, reviewable offsides is pretty bad"
+Google image him. Hes NEVER had a good haircut.,9,edurytq,train,[9],1,negative,google image him. hes never had a good haircut.
+Damn hippies.,3,ef1034r,train,[3],1,negative,damn hippies.
+I believe it was clear I disagreed. And I don’t play wow.,10,ee8d53d,test,[10],1,negative,i believe it was clear i disagreed. and i don’t play wow.
+"Yeah, however you spell it - I don’t play with them ",10,edaya61,train,[10],1,negative,"yeah, however you spell it - i don’t play with them"
+That's why I don't open Instagram that much,3,eec2s0k,train,[3],1,negative,that's why i don't open instagram that much
+Trust me it gets worse from there....i shortened it a lot,3,ed3cx2l,dev,[3],1,negative,trust me it gets worse from there....i shortened it a lot
+You've added nothing to this conversation and just repeated what everybody else. Thanks for wasting my time.,3,ef8159d,train,[3],1,negative,you've added nothing to this conversation and just repeated what everybody else. thanks for wasting my time.
+No way society should pay for your child when you are perfectly capable.,"3,10",eedbjkn,test,"[3, 10]",2,negative,no way society should pay for your child when you are perfectly capable.
+"I considered becoming a teacher, but then I considered the little bastards would eat me alive.",10,eew1p66,train,[10],1,negative,"i considered becoming a teacher, but then i considered the little bastards would eat me alive."
+[NAME] damn it I hate when enemy keepers use their hands and stuff to keep the ball outside their goal. Make a mistake pls.,"2,3",ed3p00x,train,"[2, 3]",2,negative,[name] damn it i hate when enemy keepers use their hands and stuff to keep the ball outside their goal. make a mistake pls.
+She sounds hideous.,11,ed4whhd,train,[11],1,negative,she sounds hideous.
+Oh there's still bugs? Weird,11,ee9no6c,test,[11],1,negative,oh there's still bugs? weird
+It's an underrated drama which just got snubbed on [NAME],9,edhildf,train,[9],1,negative,it's an underrated drama which just got snubbed on [name]
+"Just like you can't underestimate the capacity for evil, you can't underestimate the capacity for stupidity ",2,edlupqy,train,[2],1,negative,"just like you can't underestimate the capacity for evil, you can't underestimate the capacity for stupidity"
+Better late than never sadly I can see another label scooping him up,25,eefy7bb,train,[25],1,negative,better late than never sadly i can see another label scooping him up
+He is just awful enough to do something like that.,11,ef0xf7u,train,[11],1,negative,he is just awful enough to do something like that.
+Must be so frustrating having the wrong old man facing their own shutdowns.,2,edahxv0,dev,[2],1,negative,must be so frustrating having the wrong old man facing their own shutdowns.
+"making us look like punks, disappointing",9,ee5xnm0,test,[9],1,negative,"making us look like punks, disappointing"
+"This is like the third repost of this. But yes, very sad indeed.",25,edi4e05,train,[25],1,negative,"this is like the third repost of this. but yes, very sad indeed."
+I'm moving to the UK in 2 weeks. This terrifies me.,14,edfjjk2,train,[14],1,negative,i'm moving to the uk in 2 weeks. this terrifies me.
+There are no helpful ideas like the one you're looking for. There is only one idea... Tell your parents and get authorities involved.,10,eeqb0n0,train,[10],1,negative,there are no helpful ideas like the one you're looking for. there is only one idea... tell your parents and get authorities involved.
+I can’t stand anything about her yet. Nothing.,10,eecb68n,train,[10],1,negative,i can’t stand anything about her yet. nothing.
+Let this be a lesson at how easily manipulated some therapist are. Block the therapist immediately. He/she has been compromised by a psychopath.,2,ee0gtwq,dev,[2],1,negative,let this be a lesson at how easily manipulated some therapist are. block the therapist immediately. he/she has been compromised by a psychopath.
+"We are. EU regulations, laws created by the European Parliament. Don't say something that is blatantly untrue",3,ee05f2l,train,[3],1,negative,"we are. eu regulations, laws created by the european parliament. don't say something that is blatantly untrue"
+You die.,2,edtzlqk,train,[2],1,negative,you die.
+No idea what this means but the fact that you said sweetie lets me know that you’re probably really obnoxious or just being sarcastic,10,edxzz1l,dev,[10],1,negative,no idea what this means but the fact that you said sweetie lets me know that you’re probably really obnoxious or just being sarcastic
+You clearly don't have a clue about [NAME] career so don't start worrying about it now.,19,ed9ztp4,train,[19],1,negative,you clearly don't have a clue about [name] career so don't start worrying about it now.
+~~New?~~ We~~’ve had em~~ in Oakland ~~for a~~w~~hil~~e ~~now and they still~~ are a mess.,3,eff64c1,dev,[3],1,negative,~~new?~~ we~~’ve had em~~ in oakland ~~for a~~w~~hil~~e ~~now and they still~~ are a mess.
+"I am just afraid the Pistons front office, specifically [NAME] overvalues [NAME] and says no to this.","10,14",ee9ulaf,train,"[10, 14]",2,negative,"i am just afraid the pistons front office, specifically [name] overvalues [name] and says no to this."
+That movie really scared me when I was a kid.,14,edq6shj,train,[14],1,negative,that movie really scared me when i was a kid.
+"Lol I know, gross right? I'm hate watching the tell all again right now haha",3,eef5uhr,train,[3],1,negative,"lol i know, gross right? i'm hate watching the tell all again right now haha"
+"Sorry guys, I went a little far... You can read my apology post here.",24,ed6l9pt,train,[24],1,negative,"sorry guys, i went a little far... you can read my apology post here."
+Dammit!!!,3,eezjol3,dev,[3],1,negative,dammit!!!
+Why can't I get Hulu in Canada yet!! So annoying,3,ee8k1ny,train,[3],1,negative,why can't i get hulu in canada yet!! so annoying
+"I completely understand why some people would want to report this, I just said that I wouldn’t. You do what you think is right.",10,eeq7e8x,train,[10],1,negative,"i completely understand why some people would want to report this, i just said that i wouldn’t. you do what you think is right."
+Get in touch with a lawyer. No one in Reddit can answer this. Throwing her out really would be better.,2,ee0nj6c,train,[2],1,negative,get in touch with a lawyer. no one in reddit can answer this. throwing her out really would be better.
+me. i’m the problem. i don’t think anyone can help me anymore.,9,edot2cu,train,[9],1,negative,me. i’m the problem. i don’t think anyone can help me anymore.
+Man this sucks. Hope you’re enjoying life in a big house with lambs!,2,eezx66q,train,[2],1,negative,man this sucks. hope you’re enjoying life in a big house with lambs!
+Not really if they are busy. They may not even take a break. But again if they are regularly not responding than it is probably an issue.,10,edk6wrd,dev,[10],1,negative,not really if they are busy. they may not even take a break. but again if they are regularly not responding than it is probably an issue.
+That seems like an issue with you not him,10,eefkj15,train,[10],1,negative,that seems like an issue with you not him
+She’s a disgusting snob.. Feel bad for the workers. :(,"11,25",eetnlji,train,"[11, 25]",2,negative,she’s a disgusting snob.. feel bad for the workers. :(
+Socially it's completely unacceptable to pee your pants.,10,edspluf,train,[10],1,negative,socially it's completely unacceptable to pee your pants.
+Not anymore it seems.,10,eegvgyw,train,[10],1,negative,not anymore it seems.
+I don’t think we want some sort of incest plot arising here,10,eei09an,train,[10],1,negative,i don’t think we want some sort of incest plot arising here
+No one gives a fuck about your internet points guy,2,ed5xxpm,train,[2],1,negative,no one gives a fuck about your internet points guy
+Ok this New England accent not so fun!!,"3,9",eezk6o0,train,"[3, 9]",2,negative,ok this new england accent not so fun!!
+"It’s so hard to be a mommy! Chasing kiddos. Work, work, work!!! ","9,25",eeyq3lu,train,"[9, 25]",2,negative,"it’s so hard to be a mommy! chasing kiddos. work, work, work!!!"
+I feel sorry for him. He gotta be an awkward guy who has no friends.,25,eczhvrq,train,[25],1,negative,i feel sorry for him. he gotta be an awkward guy who has no friends.
+I am just utterly disgusted by it all,11,eew5xmw,dev,[11],1,negative,i am just utterly disgusted by it all
+This is a new level of entitlement. THE BATHROOM IS OUT OF ORDER! What makes you so entitled to use an OUT OF ORDER bathroom!,3,ef9471y,test,[3],1,negative,this is a new level of entitlement. the bathroom is out of order! what makes you so entitled to use an out of order bathroom!
+"In looking at the questions answered in the AMAs following the [NAME] podcast, I don't see any related to [NAME] or race/IQ. ",10,ednb8vq,test,[10],1,negative,"in looking at the questions answered in the amas following the [name] podcast, i don't see any related to [name] or race/iq."
+The third picture is creepy.,14,ee4qgi9,train,[14],1,negative,the third picture is creepy.
+That’s what I’m terrified of.,14,eebatsv,dev,[14],1,negative,that’s what i’m terrified of.
+Pay this man,3,edu1dgy,train,[3],1,negative,pay this man
+"To be fair, we’re still missing CP3 and [NAME]. This game has been pretty ugly overall though. ","3,11",edom4zn,train,"[3, 11]",2,negative,"to be fair, we’re still missing cp3 and [name]. this game has been pretty ugly overall though."
+It seemed weird to me as well. It's just 10mcg of cyanocobalamin with some fillers like corn starch and celulose.,11,ef96373,train,[11],1,negative,it seemed weird to me as well. it's just 10mcg of cyanocobalamin with some fillers like corn starch and celulose.
+The republicans are the military. You are an idiot.,3,eepirny,train,[3],1,negative,the republicans are the military. you are an idiot.
+"This almost makes me ashamed to be Irish. As we say here, “Scarlet for your ma for having you!”",12,eev7ico,train,[12],1,negative,"this almost makes me ashamed to be irish. as we say here, “scarlet for your ma for having you!”"
+BANG motherfucker!,2,ee5ork9,train,[2],1,negative,bang motherfucker!
+Sad truth is you cant run away from who you are no matter how hard you try :(,25,edgo6by,train,[25],1,negative,sad truth is you cant run away from who you are no matter how hard you try :(
+"Given that the murder rate is primarily caused by the so-called ""war on drugs"", I don't see how gun laws would affect it at all. ",10,edpsq4n,train,[10],1,negative,"given that the murder rate is primarily caused by the so-called ""war on drugs"", i don't see how gun laws would affect it at all."
+"[NAME] is not fascist. Heck,she's not even alt-right",10,eed0ric,test,[10],1,negative,"[name] is not fascist. heck,she's not even alt-right"
+Really that's not very sad at all,10,edypjzp,train,[10],1,negative,really that's not very sad at all
+I’m sorry this happened to you. I’m glad you got out of it.,24,ed1ongh,train,[24],1,negative,i’m sorry this happened to you. i’m glad you got out of it.
+No one wants the wrong person executed for a crime fool,10,edz9kyy,test,[10],1,negative,no one wants the wrong person executed for a crime fool
+"The type of gun he's holding. My bad, my joke wasn't as obvious as I thought.",9,edudi7f,train,[9],1,negative,"the type of gun he's holding. my bad, my joke wasn't as obvious as i thought."
+She sucks but you don’t sound much better,3,edghwas,train,[3],1,negative,she sucks but you don’t sound much better
+ARGH!!,2,edy0ygl,train,[2],1,negative,argh!!
+"The sky is actually annoying and so on (and as annoying as it makes sense. No, this is interesting how?",3,edjoxcz,train,[3],1,negative,"the sky is actually annoying and so on (and as annoying as it makes sense. no, this is interesting how?"
+This is scary!,14,ef0yu0b,dev,[14],1,negative,this is scary!
+scared for sure... scared of how much money we're gonna have to pay him it's gonna be all the moneys,14,edn8muk,train,[14],1,negative,scared for sure... scared of how much money we're gonna have to pay him it's gonna be all the moneys
+I hope [NAME] does get a new devil trigger. I’m sorry but seeing the same one repeatedly has gotten old.,25,ed8kkru,train,[25],1,negative,i hope [name] does get a new devil trigger. i’m sorry but seeing the same one repeatedly has gotten old.
+"You're not [NAME] about your joke, good pun there mate",10,ee23fqj,train,[10],1,negative,"you're not [name] about your joke, good pun there mate"
+There is nothing more disgusting than those who put children in danger unless it is the people who allow them to do more harm.,11,edqssue,train,[11],1,negative,there is nothing more disgusting than those who put children in danger unless it is the people who allow them to do more harm.
+"Sadly, that theory is plausible in the lds inc realm of thinking.",25,efesk30,train,[25],1,negative,"sadly, that theory is plausible in the lds inc realm of thinking."
+"I understand why he's confused but [NAME] is the host of the show, he can't just leave",10,ef1gjox,train,[10],1,negative,"i understand why he's confused but [name] is the host of the show, he can't just leave"
+Well that's an awful superpower to have. Maybe you could fix [NAME] tho.,10,ee8sw1t,train,[10],1,negative,well that's an awful superpower to have. maybe you could fix [name] tho.
+Looks like you just finished eating a shit covered ass.,3,eeszik9,test,[3],1,negative,looks like you just finished eating a shit covered ass.
+No. It cannot. It's a dangerous fantasy (unironically),10,eey2sbv,train,[10],1,negative,no. it cannot. it's a dangerous fantasy (unironically)
+I was also bullied at work. I was on lithium for a while. You're not alone.,25,edkc35l,train,[25],1,negative,i was also bullied at work. i was on lithium for a while. you're not alone.
+I understand why... But it's so sad we have to lie... It breaks my heart...,"9,25",edj2vvu,train,"[9, 25]",2,negative,i understand why... but it's so sad we have to lie... it breaks my heart...
+How poignant.,25,eemsxml,train,[25],1,negative,how poignant.
+Ask him if he wants to a warm glass of shut the hell up.,3,eejt58r,train,[3],1,negative,ask him if he wants to a warm glass of shut the hell up.
+"I can't stand [NAME]. Especially since her ""tatooing my own face"" video. ",10,ed1ag17,train,[10],1,negative,"i can't stand [name]. especially since her ""tatooing my own face"" video."
+Oh cool another manufactured awful [NAME] pushing untalented rapper. It’s getting more obvious as time goes by,10,efh70am,dev,[10],1,negative,oh cool another manufactured awful [name] pushing untalented rapper. it’s getting more obvious as time goes by
+"First I was afraid, I was petrified...",14,ef0twwy,train,[14],1,negative,"first i was afraid, i was petrified..."
+"Sometimes, I feel bad if I don't every now and then. I mostly talk with her on SC/IG tho. ",24,eesnvpa,train,[24],1,negative,"sometimes, i feel bad if i don't every now and then. i mostly talk with her on sc/ig tho."
+The parents are “retards” for not watching their kid near water.,3,edgahrb,train,[3],1,negative,the parents are “retards” for not watching their kid near water.
+"Hip hop has fallen down so far music in general, since the 90's. ",9,eedlycq,test,[9],1,negative,"hip hop has fallen down so far music in general, since the 90's."
+A guy tried to do this in France after the French Revolution. Did not go well.,9,edjk95x,train,[9],1,negative,a guy tried to do this in france after the french revolution. did not go well.
+What an awful last 10 minutes. Can't even make one pass to someone.,"3,10",edfzswk,train,"[3, 10]",2,negative,what an awful last 10 minutes. can't even make one pass to someone.
+This team isn’t winning the 2019 cup. I’m focused on 2022 and beyond,10,ed3z6by,train,[10],1,negative,this team isn’t winning the 2019 cup. i’m focused on 2022 and beyond
+missed a good chance to copy the one the UNC football player wrote a few years ago for an A-,24,eewd2t9,train,[24],1,negative,missed a good chance to copy the one the unc football player wrote a few years ago for an a-
+"Because you didn't realize MEPS was an acronym? Yeah, definitely taking anything you say to heart. Piss off depper. ",2,ed80tsq,train,[2],1,negative,"because you didn't realize meps was an acronym? yeah, definitely taking anything you say to heart. piss off depper."
+"Holy bait-and-switch, [NAME]. I’m so sorry, that has to be incredibly stressful to have to be around and deal with.","19,24,25",eekd8kz,test,"[19, 24, 25]",3,negative,"holy bait-and-switch, [name]. i’m so sorry, that has to be incredibly stressful to have to be around and deal with."
+Shut up and stop trolling. You're not funny,"2,3",ed9lbip,train,"[2, 3]",2,negative,shut up and stop trolling. you're not funny
+"Well, it is generating them. It has a vector space (latent space) from which you can pick out a face.",10,edpbwaa,train,[10],1,negative,"well, it is generating them. it has a vector space (latent space) from which you can pick out a face."
+> But you will probably find you are noticeably worse looking at 40 than you are at 27. Well that's disappointing.,9,edibgxl,train,[9],1,negative,> but you will probably find you are noticeably worse looking at 40 than you are at 27. well that's disappointing.
+"Ooh wrong answer, but you'll have another chance to win 10,000 dollars in the lighting round! Will be right back after these messages.",10,ee6hzfb,train,[10],1,negative,"ooh wrong answer, but you'll have another chance to win 10,000 dollars in the lighting round! will be right back after these messages."
+Now *I’M* angry,2,ee7j2ux,test,[2],1,negative,now *i’m* angry
+And I've no monkeys left.... Sorry man,"9,24",efdctt3,train,"[9, 24]",2,negative,and i've no monkeys left.... sorry man
+[NAME] damn it I'm so tired of seeing Instagram between fights,3,ef2hthv,train,[3],1,negative,[name] damn it i'm so tired of seeing instagram between fights
+- me when I’m definitely not fine but too embarrassed to admit it,12,edvr9o5,train,[12],1,negative,- me when i’m definitely not fine but too embarrassed to admit it
+"Can't believe this game actually released in the state it's in complete joke , should be criminal",10,edd47gq,train,[10],1,negative,"can't believe this game actually released in the state it's in complete joke , should be criminal"
+Fry a egg with that bad boy. And you got yourself a nice breakfast.,3,effh8rd,train,[3],1,negative,fry a egg with that bad boy. and you got yourself a nice breakfast.
+"Yup, it may not look like much but it’s still statistically significant. That’s really bad for something being decided by a coin toss.",10,eenfn82,train,[10],1,negative,"yup, it may not look like much but it’s still statistically significant. that’s really bad for something being decided by a coin toss."
+Every point you make is proven wrong lol. Just stop.,2,ed3ty28,train,[2],1,negative,every point you make is proven wrong lol. just stop.
+Also i think that person is really shitty and I’m sorry you experienced that. People are animals sometimes.,"2,24",edyd11i,train,"[2, 24]",2,negative,also i think that person is really shitty and i’m sorry you experienced that. people are animals sometimes.
+The sad part is that we are not trying to tank,25,edrz015,train,[25],1,negative,the sad part is that we are not trying to tank
+My balls shrunk up looking at that,"14,19",edms7rw,train,"[14, 19]",2,negative,my balls shrunk up looking at that
+Sports are fucking garbage. Basically just religion but with jerseys and beer in public.,11,ed29ynk,train,[11],1,negative,sports are fucking garbage. basically just religion but with jerseys and beer in public.
+"Pff sticking the bumper back on isn’t a massive task, I’d call it a win ",10,ee0dkxe,train,[10],1,negative,"pff sticking the bumper back on isn’t a massive task, i’d call it a win"
+Wait... dogs can’t use ladders!,10,edrffyl,test,[10],1,negative,wait... dogs can’t use ladders!
+What a terrible list,14,eeljynq,train,[14],1,negative,what a terrible list
+That and useful idiots.,3,eeo583j,train,[3],1,negative,that and useful idiots.
+BUT I STILL HAD ALL THEEEEEESE,2,ed25syi,train,[2],1,negative,but i still had all theeeeeese
+"And there you have it, the left who argue with personal attacks and cnn buzzwords.",2,ee3wcxe,test,[2],1,negative,"and there you have it, the left who argue with personal attacks and cnn buzzwords."
+You stole an Instagram meme? For shame,12,ee3gso5,train,[12],1,negative,you stole an instagram meme? for shame
+Lmfao I'm not here to Google easy shit for morons.,3,edja4ur,train,[3],1,negative,lmfao i'm not here to google easy shit for morons.
+I couldn’t live like this. You should leave.,10,eech5zt,train,[10],1,negative,i couldn’t live like this. you should leave.
+I feel this but I also sympathize with mentalcels because I’m mentally ill and it makes me feel even worse.,25,ed3lkc6,train,[25],1,negative,i feel this but i also sympathize with mentalcels because i’m mentally ill and it makes me feel even worse.
+I don’t remember [NAME] saying that tbh,10,eecyzlx,train,[10],1,negative,i don’t remember [name] saying that tbh
+"No you don't, you love lies and liars. ",10,eezokjr,train,[10],1,negative,"no you don't, you love lies and liars."
+I killed you in VR once. I loved it.,18,eeaf3a3,train,[18],1,positive,i killed you in vr once. i loved it.
+Very reassuring. Thank you for the effort you took to escalate this with cc and posting their detailed response. Appreciate it!!,"0,15",ee3btow,dev,"[0, 15]",2,positive,very reassuring. thank you for the effort you took to escalate this with cc and posting their detailed response. appreciate it!!
+? sometimes i play ffa with my friends to have fun,"1,17",eddiw9g,train,"[1, 17]",2,positive,? sometimes i play ffa with my friends to have fun
+Also very funny that communists can still expect it to end up in a different end-game. Well not funny though. :,1,eevtp0n,train,[1],1,positive,also very funny that communists can still expect it to end up in a different end-game. well not funny though. :
+Obviously excluding shotguns..,4,edln6l5,train,[4],1,positive,obviously excluding shotguns..
+Splash your face with cold water. Refresh.,5,ednb0v2,dev,[5],1,positive,splash your face with cold water. refresh.
+It's cool and fun and a nice change of pace but I want my hidden blades back next game.,17,eea7xxs,train,[17],1,positive,it's cool and fun and a nice change of pace but i want my hidden blades back next game.
+Haha you have a cut on your face you must be the worst person who ever lived.,1,ed6gq9t,dev,[1],1,positive,haha you have a cut on your face you must be the worst person who ever lived.
+I’m very happy for you! Congrats! 😁,17,ee7myln,dev,[17],1,positive,i’m very happy for you! congrats! 😁
+Nice win! Good luck on your future tournaments!,0,edcjij3,train,[0],1,positive,nice win! good luck on your future tournaments!
+"You’re right, I figure I can see just a few games and it might be more fun to watch them with some fellow fans","1,4",eczndhi,train,"[1, 4]",2,positive,"you’re right, i figure i can see just a few games and it might be more fun to watch them with some fellow fans"
+I love 4 and 5 just as much as the early seasons. You can't recapture lightning in a bottle; I'm just glad they kept at it.,18,edsftf4,train,[18],1,positive,i love 4 and 5 just as much as the early seasons. you can't recapture lightning in a bottle; i'm just glad they kept at it.
+I take everyone that visits me over to Lands End .. I'm a huge fan of the hike from there back to Sea Cliff!,0,ed8gwpu,dev,[0],1,positive,i take everyone that visits me over to lands end .. i'm a huge fan of the hike from there back to sea cliff!
+"You don't need to escape to have fun, if you want to win just get some friends to play with.",17,eey7373,train,[17],1,positive,"you don't need to escape to have fun, if you want to win just get some friends to play with."
+"Thank you! It has its perks, but sometimes I do think to myself that I’m not where I belong haha","1,15",eeb366t,train,"[1, 15]",2,positive,"thank you! it has its perks, but sometimes i do think to myself that i’m not where i belong haha"
+Looking for 3 tix for the Leafs on the 10th. Upper or lower. Thanks!,15,edho5qy,train,[15],1,positive,looking for 3 tix for the leafs on the 10th. upper or lower. thanks!
+Just learn from this and move on bro. Give yourself time to mourn.,4,efaze76,train,[4],1,positive,just learn from this and move on bro. give yourself time to mourn.
+cool vid! but,0,eewukqb,train,[0],1,positive,cool vid! but
+That face too. Everything was perfect.,0,ef8jnka,train,[0],1,positive,that face too. everything was perfect.
+"Riot keeping nailing it in the cinematic and music department. That was so fun to watch, especially how amazing [NAME] and [NAME] part was.","0,1",eem603h,train,"[0, 1]",2,positive,"riot keeping nailing it in the cinematic and music department. that was so fun to watch, especially how amazing [name] and [name] part was."
+That’s a sweet hoodie,0,edw5tob,train,[0],1,positive,that’s a sweet hoodie
+ooh thems would be nice,0,ef0pqiv,train,[0],1,positive,ooh thems would be nice
+That sounds really interesting.,13,eeyibw0,train,[13],1,positive,that sounds really interesting.
+this is great TV. I want to see her do this on Legends,0,edgjyqc,train,[0],1,positive,this is great tv. i want to see her do this on legends
+stay safe man,5,efg27pe,train,[5],1,positive,stay safe man
+Yeah if you’re able to fulfill that. Hopefully the bonus is worth it,"4,20",efa4bup,test,"[4, 20]",2,positive,yeah if you’re able to fulfill that. hopefully the bonus is worth it
+"For some reason, I thought this was one of his Bros trying to save him from her.",5,eewuqqt,train,[5],1,positive,"for some reason, i thought this was one of his bros trying to save him from her."
+Good luck and Godspeed.,0,efeppa6,test,[0],1,positive,good luck and godspeed.
+I have been working here almost two years and have never seen this website ever.,4,eeg05eq,dev,[4],1,positive,i have been working here almost two years and have never seen this website ever.
+Fair enough haha,1,eeqxufc,train,[1],1,positive,fair enough haha
+Yeah that happened to me twice a month for years with an ex. Maybe someday we’ll do it 😅,20,ed9efwc,train,[20],1,positive,yeah that happened to me twice a month for years with an ex. maybe someday we’ll do it 😅
+It's a great side business. Great margins no returns,0,ed5gbdl,train,[0],1,positive,it's a great side business. great margins no returns
+I just looked for this sub so I could comment on how great he is.,"0,4",ef4awhr,train,"[0, 4]",2,positive,i just looked for this sub so i could comment on how great he is.
+Super helpful. Thanks!,15,ee86hvo,train,[15],1,positive,super helpful. thanks!
+I'm glad I could contribute some positivity! All the best to you and your kids!,15,ef1s50b,test,[15],1,positive,i'm glad i could contribute some positivity! all the best to you and your kids!
+But it looks so fluffy,18,ef26d2u,dev,[18],1,positive,but it looks so fluffy
+That’s pretty amazing. You made me smile for sure today man. Cheers on a talent and a great setup.,0,edtzvy1,train,[0],1,positive,that’s pretty amazing. you made me smile for sure today man. cheers on a talent and a great setup.
+Thanks mate!,15,eee0npj,train,[15],1,positive,thanks mate!
+We don't care as much for 69. Hard to do properly. Glad it works for you. We prefer to take turns.,20,ed20lrl,train,[20],1,positive,we don't care as much for 69. hard to do properly. glad it works for you. we prefer to take turns.
+"She want to take it slow, I can see that... I deal with those girls all the time, they my favorite ",17,ed3rs61,train,[17],1,positive,"she want to take it slow, i can see that... i deal with those girls all the time, they my favorite"
+"Oh I love flirtationships! This is normally us, but work takes us to a long distance relationship half of the year. ",18,efdqmtz,train,[18],1,positive,"oh i love flirtationships! this is normally us, but work takes us to a long distance relationship half of the year."
+I'm cringing for you. Good luck in your future after this.,"5,20",eemo03i,train,"[5, 20]",2,positive,i'm cringing for you. good luck in your future after this.
+"AWIL, great movie.",0,ef1e48a,train,[0],1,positive,"awil, great movie."
+Wolf spiders are crazy too. Plus they carry all their babies on them!,0,ed40wts,train,[0],1,positive,wolf spiders are crazy too. plus they carry all their babies on them!
+"Thanks, I understand what you mean, this made me feel better :)",15,edj8ipq,train,[15],1,positive,"thanks, i understand what you mean, this made me feel better :)"
+I mean [NAME] rookie of the year thing. Lol am dumbass Just a misunderstanding.,1,ed1eb74,train,[1],1,positive,i mean [name] rookie of the year thing. lol am dumbass just a misunderstanding.
+He makes Talking Thrones look good.,"0,4",ee5lqz5,train,"[0, 4]",2,positive,he makes talking thrones look good.
+It makes me feel good. Wholesome is a very subjective thing.,17,ef5af6v,train,[17],1,positive,it makes me feel good. wholesome is a very subjective thing.
+Does it contain like 5 members like the real one? lol.,1,ednshdu,train,[1],1,positive,does it contain like 5 members like the real one? lol.
+I think it may be interesting if the public could vote for films.,13,eez3dvy,train,[13],1,positive,i think it may be interesting if the public could vote for films.
+"Congratulations! Welcome to the world, new person!",13,eez0te5,train,[13],1,positive,"congratulations! welcome to the world, new person!"
+"hope everything ended up alright, op! ",20,ed6g72x,train,[20],1,positive,"hope everything ended up alright, op!"
+Glad you got to see a good one!,17,ed9xzpd,train,[17],1,positive,glad you got to see a good one!
+first of all calm down. second,5,eeje1qk,dev,[5],1,positive,first of all calm down. second
+They are very heavily scripted which is why it can be borderline unethical.,4,eeqff2d,test,[4],1,positive,they are very heavily scripted which is why it can be borderline unethical.
+Ozone Coffee near Old Street - Kiwi coffee shop; it’s great.,0,ef11o81,dev,[0],1,positive,ozone coffee near old street - kiwi coffee shop; it’s great.
+LOL I read that and slavated. I wish we could pull that sweet of a deal off.,"1,20",ee3o0e9,train,"[1, 20]",2,positive,lol i read that and slavated. i wish we could pull that sweet of a deal off.
+"Ha ha, that's absolutely fair enough. :)",4,ee401bt,train,[4],1,positive,"ha ha, that's absolutely fair enough. :)"
+"oh, that's cool! Well, i'll say that the budget for this one definitely shows!",0,eeyeu61,train,[0],1,positive,"oh, that's cool! well, i'll say that the budget for this one definitely shows!"
+Is this cronometer? Thanks.,15,eduy8mj,train,[15],1,positive,is this cronometer? thanks.
+"CBP are doing great work here. Well worth giving them some cash, can't wait to go visit",0,edkdjto,test,[0],1,positive,"cbp are doing great work here. well worth giving them some cash, can't wait to go visit"
+Was thinking this would go the route of actually eating the thin guy. Bravo. 👏👏,"0,20",edxpu1u,train,"[0, 20]",2,positive,was thinking this would go the route of actually eating the thin guy. bravo. 👏👏
+Nize it lol. Everyone on this subreddit sounds like they’re 50+,1,ef56mkv,train,[1],1,positive,nize it lol. everyone on this subreddit sounds like they’re 50+
+Oh hey this is pretty awesome! I've never seen such a concise itinerary on one page before.,0,edw2gad,dev,[0],1,positive,oh hey this is pretty awesome! i've never seen such a concise itinerary on one page before.
+"Lol, believe me you would know. ",1,eecst3y,train,[1],1,positive,"lol, believe me you would know."
+"Wish I could vote this up 1,000!",8,efa36cl,train,[8],1,positive,"wish i could vote this up 1,000!"
+I hope the surgery goes well and have a quick recovery 💚,"5,20",edt0om4,train,"[5, 20]",2,positive,i hope the surgery goes well and have a quick recovery 💚
+my first thought was Superstar!,4,edhpjpm,dev,[4],1,positive,my first thought was superstar!
+Ahhhh fond memories,17,eea2pi2,train,[17],1,positive,ahhhh fond memories
+"I like this template, it makes me happy.","17,18",ef85zca,train,"[17, 18]",2,positive,"i like this template, it makes me happy."
+someone needs to up their weed game damn,20,ef3lmqh,dev,[20],1,positive,someone needs to up their weed game damn
+Haha. Yeah there is a vaccination now. When I was a kid my parents did the same thing. It hadn’t been developed yet.,1,ee09sr9,train,[1],1,positive,haha. yeah there is a vaccination now. when i was a kid my parents did the same thing. it hadn’t been developed yet.
+I love Crimson Skies.... That's a completely fucked thing to do.,18,ef7zc5q,train,[18],1,positive,i love crimson skies.... that's a completely fucked thing to do.
+Stick around! Would love your input / POV!,18,ef8nqf7,train,[18],1,positive,stick around! would love your input / pov!
+"Pay you for what, just standing there? Done.",4,eer6cua,train,[4],1,positive,"pay you for what, just standing there? done."
+"Yep, same here. Got way too excited, then logical part of my brain kicked in. ","4,13",edn7l6w,train,"[4, 13]",2,positive,"yep, same here. got way too excited, then logical part of my brain kicked in."
+"Totally agree, except I usually (this occasion included) lack the pity haha.","1,4",effbd7i,test,"[1, 4]",2,positive,"totally agree, except i usually (this occasion included) lack the pity haha."
+It’s funny,1,ee8bamh,train,[1],1,positive,it’s funny
+YES! I LOVE Olaplex :),18,eer0lzc,train,[18],1,positive,yes! i love olaplex :)
+We don't lmao. Anything with humans will have the same problems.,1,ee4pxaq,train,[1],1,positive,we don't lmao. anything with humans will have the same problems.
+"Oh my, it belongs to r/comedyheaven. Laughed for a good minute","1,17",edssn96,train,"[1, 17]",2,positive,"oh my, it belongs to r/comedyheaven. laughed for a good minute"
+I like to think [NAME] is finishing the school year before coming back home.,18,ef82dk7,train,[18],1,positive,i like to think [name] is finishing the school year before coming back home.
+I believe you copied and paste from somewhere or previous answer. We are definitely not talking about the same thing. Hope you get better man. Cheers.,"17,20",edge699,train,"[17, 20]",2,positive,i believe you copied and paste from somewhere or previous answer. we are definitely not talking about the same thing. hope you get better man. cheers.
+"I love all the cast in the later seasons, but the [NAME] relationship in seasons 2-4 are prime.",18,edg3po0,train,[18],1,positive,"i love all the cast in the later seasons, but the [name] relationship in seasons 2-4 are prime."
+Thats pretty sweet.,0,eeeakrb,train,[0],1,positive,thats pretty sweet.
+New flavour! I love it!,18,edhgok1,train,[18],1,positive,new flavour! i love it!
+"Yup, I must be overreacting too and it's not a big deal. It's amazing the justifications used for this nonsense.",0,edcja4e,train,[0],1,positive,"yup, i must be overreacting too and it's not a big deal. it's amazing the justifications used for this nonsense."
+Don't stop cold turkey. It's dangerous and you can have deadly seizures. Taper down if you are going to quit any benzo.,5,edr0m97,train,[5],1,positive,don't stop cold turkey. it's dangerous and you can have deadly seizures. taper down if you are going to quit any benzo.
+this is so unbelievably adorable,0,eddqi93,train,[0],1,positive,this is so unbelievably adorable
+So THIS is what it's like to have a seizure when listening to self control...,4,ede9itx,train,[4],1,positive,so this is what it's like to have a seizure when listening to self control...
+"Thanks for the info, I was thinking the same.",15,ef33atv,train,[15],1,positive,"thanks for the info, i was thinking the same."
+Great snap. Try again in a week when the lights are on at the aus open.,0,edgq0jm,train,[0],1,positive,great snap. try again in a week when the lights are on at the aus open.
+"In the short term, yes. ",4,edtzjr5,train,[4],1,positive,"in the short term, yes."
+"It's amazing that things like this still exist, considering how much English-language education there is. ",0,ef6huv2,train,[0],1,positive,"it's amazing that things like this still exist, considering how much english-language education there is."
+"He’s a coward, but no need to ruin his life. You should feel sorry for him. ",5,edqh2ev,train,[5],1,positive,"he’s a coward, but no need to ruin his life. you should feel sorry for him."
+"Watching girly tv shows. Stuff like gossip girl, pretty little liars, and gilmore girls are all a guilty pleasure","1,17",ef7qwwd,train,"[1, 17]",2,positive,"watching girly tv shows. stuff like gossip girl, pretty little liars, and gilmore girls are all a guilty pleasure"
+"I know! It amazes me every day, but I'm SO, SO thankful for those lists.","0,15",eemywxe,train,"[0, 15]",2,positive,"i know! it amazes me every day, but i'm so, so thankful for those lists."
+Ahhhh That's rich.,13,edo2y4f,train,[13],1,positive,ahhhh that's rich.
+Lol alright dude. Nice chat.,0,efajo6t,train,[0],1,positive,lol alright dude. nice chat.
+such a cute boy!,0,eezd185,dev,[0],1,positive,such a cute boy!
+"She loves to scream ""[NAME]"" during anal.",18,ednnjnp,train,[18],1,positive,"she loves to scream ""[name]"" during anal."
+Lmao good man,0,ed24zev,train,[0],1,positive,lmao good man
+Yeah more and more I play BFV I just find myself wishing this thing or that thing was more like the old BF’s.,8,eemlmxb,train,[8],1,positive,yeah more and more i play bfv i just find myself wishing this thing or that thing was more like the old bf’s.
+"Amazing, thanks for posting.",15,edlf4z7,train,[15],1,positive,"amazing, thanks for posting."
+"Ah, my bad. Always mix em up. Thanks for the correction!",15,edxqefk,train,[15],1,positive,"ah, my bad. always mix em up. thanks for the correction!"
+I see Barca fans saying [NAME] is better and I can't help but laugh.,1,ef1o890,train,[1],1,positive,i see barca fans saying [name] is better and i can't help but laugh.
+[NAME] and [NAME]. Both are really cute in different ways,0,ee3gkla,train,[0],1,positive,[name] and [name]. both are really cute in different ways
+Lucky I caught people reacting on twitter. For some reason I thought this game as at 6 PM.,17,ee038me,train,[17],1,positive,lucky i caught people reacting on twitter. for some reason i thought this game as at 6 pm.
+"The internationalist EU. The [NAME], [NAME], [NAME] and [NAME] are just brimming with all that international SOLIDARITY ❤️",4,edpv252,train,[4],1,positive,"the internationalist eu. the [name], [name], [name] and [name] are just brimming with all that international solidarity ❤️"
+"Yeah I was waiting for him to coming at the end with ""Why don't you just let us do it?"" I would.",4,eddo0w9,train,[4],1,positive,"yeah i was waiting for him to coming at the end with ""why don't you just let us do it?"" i would."
+It hasn’t happened yet. Just talk to the supervisor or HR. In the meantime don’t borrow trouble.,5,efeu9xi,test,[5],1,positive,it hasn’t happened yet. just talk to the supervisor or hr. in the meantime don’t borrow trouble.
+Ugh I've had my mirena for a few years. I get none of bleeding and all of the cramps,4,edfp4va,train,[4],1,positive,ugh i've had my mirena for a few years. i get none of bleeding and all of the cramps
+"Plot twist, they're all looking at a mirror because everyone there is a beautiful student",0,eeu03n9,train,[0],1,positive,"plot twist, they're all looking at a mirror because everyone there is a beautiful student"
+Just think of the awesome stories though!,17,ee0mcna,train,[17],1,positive,just think of the awesome stories though!
+> It’s really not that difficult to win in this league lol,1,ef6swev,train,[1],1,positive,> it’s really not that difficult to win in this league lol
+It's alright old man we're almost to your room,5,eejfrq9,test,[5],1,positive,it's alright old man we're almost to your room
+It's such a lol watching them trying to desperately rationalise their literalism.,1,ef9ehgv,dev,[1],1,positive,it's such a lol watching them trying to desperately rationalise their literalism.
+That last paragraph before the edit lmao. So fake it hurts.,1,eep60sh,train,[1],1,positive,that last paragraph before the edit lmao. so fake it hurts.
+"Personally my number one ST love is [NAME], [NAME] is a close second tho.",18,eet8yzy,train,[18],1,positive,"personally my number one st love is [name], [name] is a close second tho."
+Checking in from section 11. Ready for a good ol fashioned ass whoopin.,13,ed1uwg6,dev,[13],1,positive,checking in from section 11. ready for a good ol fashioned ass whoopin.
+Something my mom always told me is to say what you’re going to use a gift for in your thank you note.,15,ed77o5x,train,[15],1,positive,something my mom always told me is to say what you’re going to use a gift for in your thank you note.
+Thank you!!,15,ef5srab,train,[15],1,positive,thank you!!
+This made me smile. I watched it on YouTube.,17,eexx21p,train,[17],1,positive,this made me smile. i watched it on youtube.
+Your spine is so shiny! Good for you!,"0,5",ef1fy2u,train,"[0, 5]",2,positive,your spine is so shiny! good for you!
+"i guess there is nothing wrong if i say ""May [NAME] grant you love, guidance and happiness"" And yes, that was directed towards you",18,edtdcoe,train,[18],1,positive,"i guess there is nothing wrong if i say ""may [name] grant you love, guidance and happiness"" and yes, that was directed towards you"
+It really is! I loved everything about it. I'm so happy my friend told me about the franchise :),18,edomj00,train,[18],1,positive,it really is! i loved everything about it. i'm so happy my friend told me about the franchise :)
+Wow your post history is toxic.,0,edq7ckz,train,[0],1,positive,wow your post history is toxic.
+We can only hope that they will appreciate our sacrifices once they get older!,20,edg198b,train,[20],1,positive,we can only hope that they will appreciate our sacrifices once they get older!
+We are on the same boat mate. Im pretty sure many people did.,4,ed8fnik,dev,[4],1,positive,we are on the same boat mate. im pretty sure many people did.
+Nah you just gotta know how to use him. I've had great matches using him,0,eedw0bb,dev,[0],1,positive,nah you just gotta know how to use him. i've had great matches using him
+This idea is brilliant.,0,edm8pxk,train,[0],1,positive,this idea is brilliant.
+"My dad makes that joke ""I have to fight anorexia"", his BMI is 31...",1,ed0mvkw,train,[1],1,positive,"my dad makes that joke ""i have to fight anorexia"", his bmi is 31..."
+"No problem, hope things get better for you guys soon!",20,edrpqmt,train,[20],1,positive,"no problem, hope things get better for you guys soon!"
+This is genius. The ultimate prank.,4,ed0sy6u,train,[4],1,positive,this is genius. the ultimate prank.
+I will dude. Have a good one,8,ee19evr,train,[8],1,positive,i will dude. have a good one
+All the ladies can stay at my place.,5,ed9g2pm,test,[5],1,positive,all the ladies can stay at my place.
+Haha fucking gottem,1,eevbsyl,train,[1],1,positive,haha fucking gottem
+When I'm the fifth Hokage I'm gonna make sure no one has to go through that sort of abuse! Believe it!!,4,efb2f53,train,[4],1,positive,when i'm the fifth hokage i'm gonna make sure no one has to go through that sort of abuse! believe it!!
+This is so sweet. Thank you for being an awesome parent !,15,edcgrvs,train,[15],1,positive,this is so sweet. thank you for being an awesome parent !
+"To me, the best smell a person can have is just a clean smell. ",0,ee2cxdq,train,[0],1,positive,"to me, the best smell a person can have is just a clean smell."
+"You're a bad person, but a great [NAME].",0,ee64ajc,train,[0],1,positive,"you're a bad person, but a great [name]."
+It's honestly the best news I've heard all season.,17,ed7bg7i,test,[17],1,positive,it's honestly the best news i've heard all season.
+[NAME] still got a little pop tho for calling for the match. Makes me smile that the crowd still loves her.,"17,18",ef89vpr,train,"[17, 18]",2,positive,[name] still got a little pop tho for calling for the match. makes me smile that the crowd still loves her.
+"I apologise. It looks like you can be charming from time to time, not only today.",15,edwab5i,train,[15],1,positive,"i apologise. it looks like you can be charming from time to time, not only today."
+"Proud [NAME], proud European. There are at least 16m of us.",21,efal14p,train,[21],1,positive,"proud [name], proud european. there are at least 16m of us."
+"[NAME] that website is cancer. Also I love how the main ""entertainment"" in it is straight up harassment.",18,edmjehl,test,[18],1,positive,"[name] that website is cancer. also i love how the main ""entertainment"" in it is straight up harassment."
+Detroit can be interesting...,13,ef43ix0,train,[13],1,positive,detroit can be interesting...
+Yeah she looks pretty cute in that pic tbh,0,eeps2fp,train,[0],1,positive,yeah she looks pretty cute in that pic tbh
+i really hope this is old and ironic,20,ed3s65e,train,[20],1,positive,i really hope this is old and ironic
+"[NAME] is so good at drafting too, but he just struggles as a head coach. I’d be ok with this ",0,edbn9gl,train,[0],1,positive,"[name] is so good at drafting too, but he just struggles as a head coach. i’d be ok with this"
+I look amazing,0,edi99lb,train,[0],1,positive,i look amazing
+"Video games are great, but sometimes it’s nice to unplug and play a game of Jenga with your cat",0,efgdova,test,[0],1,positive,"video games are great, but sometimes it’s nice to unplug and play a game of jenga with your cat"
+One million points for Slytherin!,17,ee7wi9p,train,[17],1,positive,one million points for slytherin!
+Gotta protect’em!,5,ed7dq81,train,[5],1,positive,gotta protect’em!
+Thank you. Message me.,15,edrwx44,train,[15],1,positive,thank you. message me.
+Glad I'm not the only one,"17,23",edcau2b,test,"[17, 23]",2,positive,glad i'm not the only one
+Just made my first robocough purchase. Glad I used the website,"0,17",eda26ma,dev,"[0, 17]",2,positive,just made my first robocough purchase. glad i used the website
+"Seriously, I’ve never had rendering problems (External SSD) until now... Not even on the PTR",4,eeueyds,train,[4],1,positive,"seriously, i’ve never had rendering problems (external ssd) until now... not even on the ptr"
+"Gorgeous cats, poor babies",0,eezniuu,train,[0],1,positive,"gorgeous cats, poor babies"
+r/NagafenCoD is ecstatic,13,eekzhyh,dev,[13],1,positive,r/nagafencod is ecstatic
+Watson is a great dog name! I think you just named my next dog!,0,edx4mpr,train,[0],1,positive,watson is a great dog name! i think you just named my next dog!
+"Okay, enough me being a great mom.",21,ee8lyzf,train,[21],1,positive,"okay, enough me being a great mom."
+"That comment about ""kill him with kindness"" was kinda unnecessary. How about just kindness for kindness sake? lol",1,eezdmnb,train,[1],1,positive,"that comment about ""kill him with kindness"" was kinda unnecessary. how about just kindness for kindness sake? lol"
+Agree she doesn't deserve happiness since she has taken it from you!!,4,eeq9xpp,train,[4],1,positive,agree she doesn't deserve happiness since she has taken it from you!!
+Saves me going out to buy toilet paper today,"4,23",ee9jcre,dev,"[4, 23]",2,positive,saves me going out to buy toilet paper today
+I told him I loved him and he blushed so hard. It was the best. Of course that classic smile was there as well,"0,18",eei4iq9,train,"[0, 18]",2,positive,i told him i loved him and he blushed so hard. it was the best. of course that classic smile was there as well
+This made me snort while laughing. Well done!,1,ed3fkca,test,[1],1,positive,this made me snort while laughing. well done!
+The reason I play quickmatch. I wont feel the shame..,4,ef6dpsf,train,[4],1,positive,the reason i play quickmatch. i wont feel the shame..
+Lol it was worse for them last year,1,eeme8hl,dev,[1],1,positive,lol it was worse for them last year
+good cause i don’t want it!! haha.,1,edz8siw,train,[1],1,positive,good cause i don’t want it!! haha.
+"Lol, you guys are as popular in this thread as in real life!",1,ef9zxqp,train,[1],1,positive,"lol, you guys are as popular in this thread as in real life!"
+"Here in Russia, we do not like when our culture is misrepresented, but we make fun of such misrepresentations.",1,ee7v8oj,dev,[1],1,positive,"here in russia, we do not like when our culture is misrepresented, but we make fun of such misrepresentations."
+"Happy Cake Day! I, too, have been a victim of cake.","13,17",edc0atm,train,"[13, 17]",2,positive,"happy cake day! i, too, have been a victim of cake."
+I know right?! My parents are extremely proud & grateful they don't have to help me pay debt.,0,edt2xdz,train,[0],1,positive,i know right?! my parents are extremely proud & grateful they don't have to help me pay debt.
+Amazing. You will defend [NAME] no matter what huh?,0,edi7hg7,train,[0],1,positive,amazing. you will defend [name] no matter what huh?
+"Get his master class. My boyfriend watched it and he got obsessed with cooking, knife techniques, etc. (for like 3 months).",0,efg41qp,train,[0],1,positive,"get his master class. my boyfriend watched it and he got obsessed with cooking, knife techniques, etc. (for like 3 months)."
+Thank you! Took this on my IPhone 7!,15,ef19umv,train,[15],1,positive,thank you! took this on my iphone 7!
+"I am glad that you’re doing well, it’s a difficult process but incredibly rewarding, I imagine. Best of luck on your journey! ","15,17",edvilvq,train,"[15, 17]",2,positive,"i am glad that you’re doing well, it’s a difficult process but incredibly rewarding, i imagine. best of luck on your journey!"
+I like your baby😍,18,eectd9w,train,[18],1,positive,i like your baby😍
+Not sure what carrier you have but TMobile has a pretty damn good scam call blocker included in their plans.,0,eet2yd1,train,[0],1,positive,not sure what carrier you have but tmobile has a pretty damn good scam call blocker included in their plans.
+I second this sentiment! This has bothered me since the beginning and I don’t know if she really grasps how incredibly offensive this is!,4,edd9ksk,train,[4],1,positive,i second this sentiment! this has bothered me since the beginning and i don’t know if she really grasps how incredibly offensive this is!
+Gone Girl 2 looks like it's gonna be great.,0,efaq8i5,train,[0],1,positive,gone girl 2 looks like it's gonna be great.
+"Search your feelings, you know it to be true",4,ee38vkq,train,[4],1,positive,"search your feelings, you know it to be true"
+Respect for the pedes,4,eefvvg0,train,[4],1,positive,respect for the pedes
+So basically she’ll fall even more for him lol,1,eedpjd5,train,[1],1,positive,so basically she’ll fall even more for him lol
+Or at least a couple more visits to the booth. I enjoyed hearing him adding to the banter.,17,ee7b2n7,train,[17],1,positive,or at least a couple more visits to the booth. i enjoyed hearing him adding to the banter.
+"Yes, dude! I'd love to see it finished. ",18,edg6bw4,train,[18],1,positive,"yes, dude! i'd love to see it finished."
+That’s awesome.,0,eeh3zvr,train,[0],1,positive,that’s awesome.
+Another strange signing. [NAME] seems great at spotting backup players. 20 odd signings and probably 4 have been decent?,0,eebebg1,dev,[0],1,positive,another strange signing. [name] seems great at spotting backup players. 20 odd signings and probably 4 have been decent?
+"Man, she took it pretty well. I’d be screaming my damn head off. ",0,ee28w85,train,[0],1,positive,"man, she took it pretty well. i’d be screaming my damn head off."
+Thank you. It is somewhat comforting to think this may be the real issue and not that she just doesn't want to with me anymore.,15,ef0lq17,train,[15],1,positive,thank you. it is somewhat comforting to think this may be the real issue and not that she just doesn't want to with me anymore.
+Thank you! :),15,eelbtic,train,[15],1,positive,thank you! :)
+"Well, you know what they say..... ....I can't think of any witty comment to say about that.",1,edukeas,dev,[1],1,positive,"well, you know what they say..... ....i can't think of any witty comment to say about that."
+One of the best pubs in London. Even more likely inside!!,0,ee5nfbq,test,[0],1,positive,one of the best pubs in london. even more likely inside!!
+thanks for this,15,eez55ml,train,[15],1,positive,thanks for this
+A part of my soul died from reading that. Thank you for making me dumber from this experience.,15,ef3llrg,train,[15],1,positive,a part of my soul died from reading that. thank you for making me dumber from this experience.
+"Stay busy with good things, hang in there. Just take it 24 hours at a time. You got this,",5,ee4nyhn,train,[5],1,positive,"stay busy with good things, hang in there. just take it 24 hours at a time. you got this,"
+> The parents don’t parent anymore. I am sure this fact is well referenced in [NAME] new curriculum.,4,ed4pbqy,train,[4],1,positive,> the parents don’t parent anymore. i am sure this fact is well referenced in [name] new curriculum.
+happy cake day,13,ededdtl,train,[13],1,positive,happy cake day
+dear [NAME] they're multiplying...,4,edga1d6,train,[4],1,positive,dear [name] they're multiplying...
+Don't feel bad I am sure the otters are getting taken care care of just fine.,5,ee9urkz,train,[5],1,positive,don't feel bad i am sure the otters are getting taken care care of just fine.
+He was born in Scotland so as much as I’d love him to run it’s not likely.,18,eeeawok,dev,[18],1,positive,he was born in scotland so as much as i’d love him to run it’s not likely.
+I love [NAME] at the net,18,eeeq6q9,dev,[18],1,positive,i love [name] at the net
+"Yes and quite alot of reasons building up. Me, people, past. I hope you will be ok.",5,edip0e9,train,[5],1,positive,"yes and quite alot of reasons building up. me, people, past. i hope you will be ok."
+"I love life, happy new year boys!",18,eczqh7j,train,[18],1,positive,"i love life, happy new year boys!"
+the ALTERNATE caption! good thinking!,0,eeb6403,train,[0],1,positive,the alternate caption! good thinking!
+"I like your enthusiasm and hope for the same outcome, but as the old saying goes- don't count your eggs before they hatch. ","0,18,20",ee3db19,train,"[0, 18, 20]",3,positive,"i like your enthusiasm and hope for the same outcome, but as the old saying goes- don't count your eggs before they hatch."
+Lol! Nope. Any muscle in your body will shrink if yiu dont use it.,1,ee0wkun,train,[1],1,positive,lol! nope. any muscle in your body will shrink if yiu dont use it.
+A new apartman will give you peace of mind. Start saving up.,"4,5",ef1u0th,train,"[4, 5]",2,positive,a new apartman will give you peace of mind. start saving up.
+"Ferrets are such good ESA's though! Good for you at least, I love ferrets with all of my heart.","0,18",ef8plii,train,"[0, 18]",2,positive,"ferrets are such good esa's though! good for you at least, i love ferrets with all of my heart."
+Style of play is overrated. We spent half of the season sticking to a style of play. We should play what gives wins.,4,ee1dowq,train,[4],1,positive,style of play is overrated. we spent half of the season sticking to a style of play. we should play what gives wins.
+That's just... Wow. I would've called CPS on her.,0,eeqrjr3,train,[0],1,positive,that's just... wow. i would've called cps on her.
+so true lmao,"1,4",eeaj34s,test,"[1, 4]",2,positive,so true lmao
+Because in a world of fake people you need strangers being mean to get an honest opinion.,20,edb5asu,train,[20],1,positive,because in a world of fake people you need strangers being mean to get an honest opinion.
+yeah so even after this he got drafted at 41 only lol...and he dominated vs KAT and rest,1,efdp2hv,train,[1],1,positive,yeah so even after this he got drafted at 41 only lol...and he dominated vs kat and rest
+My vanity point for my love for SS is that it has a lance lord.,4,efgv1ji,train,[4],1,positive,my vanity point for my love for ss is that it has a lance lord.
+Looks like the other driver to the right was predicting that to happen. You can see the brake lights come on the SUV.,4,ed5sxk3,train,[4],1,positive,looks like the other driver to the right was predicting that to happen. you can see the brake lights come on the suv.
+I feel like it looked like Ru was well meaning at first but after 10 years we sort of see the formula lol,1,ed53qtu,dev,[1],1,positive,i feel like it looked like ru was well meaning at first but after 10 years we sort of see the formula lol
+"Despite what you may feel about me, I’m happy you got that off your chest, I hope you feel better!",20,edc3f2k,train,[20],1,positive,"despite what you may feel about me, i’m happy you got that off your chest, i hope you feel better!"
+Red Line guys are awesome. The Chicago office is going to be infinitely better than te New York one. So much for ditching the whole city thing.,0,ed35ory,train,[0],1,positive,red line guys are awesome. the chicago office is going to be infinitely better than te new york one. so much for ditching the whole city thing.
+I like how nobody else is doing anything to stop him,18,eer4zkz,dev,[18],1,positive,i like how nobody else is doing anything to stop him
+Thank you. That was driving me crazy. I thought her response would actually be her correcting him.,15,eehlih2,train,[15],1,positive,thank you. that was driving me crazy. i thought her response would actually be her correcting him.
+"He is good! Funny thing is, a lot of the religious dogmatics in his videos remind me of certain IT posters.",1,eemoy68,train,[1],1,positive,"he is good! funny thing is, a lot of the religious dogmatics in his videos remind me of certain it posters."
+"Ah, I work 9-5 :( but I appreciate the invite!",0,eexu5vy,train,[0],1,positive,"ah, i work 9-5 :( but i appreciate the invite!"
+Oof thank you,15,ee7ef1z,train,[15],1,positive,oof thank you
+I love the Nets,18,ee949jt,train,[18],1,positive,i love the nets
+You live in a wonderful fantasy world where all the students will pretend they are not adolescents with raging hormones. Charming.,0,ee8b7dk,train,[0],1,positive,you live in a wonderful fantasy world where all the students will pretend they are not adolescents with raging hormones. charming.
+She seems like such a happy kid too!,17,ed6u4vi,train,[17],1,positive,she seems like such a happy kid too!
+> I'm sure there are plenty of us who have been through it to. Seconded.,4,eevrugu,train,[4],1,positive,> i'm sure there are plenty of us who have been through it to. seconded.
+"I wish Florida was a thing for me... But I'm keeping toasty with a little liquor love in Erie, PA... ","8,18",eeq0czo,train,"[8, 18]",2,positive,"i wish florida was a thing for me... but i'm keeping toasty with a little liquor love in erie, pa..."
+I thought I was the only knicks/browns fan on this sub! That's cool. But yeah I love hearing him and clyde do broadcasts,18,ee4x2il,train,[18],1,positive,i thought i was the only knicks/browns fan on this sub! that's cool. but yeah i love hearing him and clyde do broadcasts
+"West Hartford, CT. Unfortunately it's not religious. Thank you for the response.",15,ee891lc,train,[15],1,positive,"west hartford, ct. unfortunately it's not religious. thank you for the response."
+"I’m a hitman. Joke. I’m a forensic science student. Really enjoy my course, but I’m changing to biomedicine. ",17,eduw05w,dev,[17],1,positive,"i’m a hitman. joke. i’m a forensic science student. really enjoy my course, but i’m changing to biomedicine."
+Even more of a reason to nurse on your side! :),4,edx9k71,train,[4],1,positive,even more of a reason to nurse on your side! :)
+Thank you for being proud of me!,15,eeqyfk0,train,[15],1,positive,thank you for being proud of me!
+Now this is some good fucking content,13,eeqmtvr,train,[13],1,positive,now this is some good fucking content
+"I love you so much. > **""putas""** Qué eres mi que? (don't how can i translate it)",18,edom021,train,[18],1,positive,"i love you so much. > **""putas""** qué eres mi que? (don't how can i translate it)"
+"As a lover of PG and Scrubs, I've not seen this one. What a genius tongue in cheek celebration to [NAME], [NAME] and PG.",0,edw8ffm,dev,[0],1,positive,"as a lover of pg and scrubs, i've not seen this one. what a genius tongue in cheek celebration to [name], [name] and pg."
+"She won't be happy single. One of her biggest wishes is that she wants someone to love her for her, not her claim. ",8,edhn3of,dev,[8],1,positive,"she won't be happy single. one of her biggest wishes is that she wants someone to love her for her, not her claim."
+Definitely didn’t give [NAME] a huge scar,4,ef44i8b,train,[4],1,positive,definitely didn’t give [name] a huge scar
+"I’ll be honest, I didn’t expect that to be real",4,eerzcr2,train,[4],1,positive,"i’ll be honest, i didn’t expect that to be real"
+"First of all, no. Second of all, she probable is still in love with you ",18,efglozv,train,[18],1,positive,"first of all, no. second of all, she probable is still in love with you"
+I remember seeing the trailer for this. I was lit when I heard [NAME]. Great movie,0,ee4464y,train,[0],1,positive,i remember seeing the trailer for this. i was lit when i heard [name]. great movie
+[NAME] someone kick this dork,1,edbwavr,dev,[1],1,positive,[name] someone kick this dork
+"Ya did good, bud.",0,edq8t3g,dev,[0],1,positive,"ya did good, bud."
+I will thanks :),15,eddkv5t,test,[15],1,positive,i will thanks :)
+Gee I wish.,8,ee5euh9,train,[8],1,positive,gee i wish.
+You did so good for yourself though! If you had the mother you deserve she would have the sense to be proud of you. :),0,ed4iz3u,train,[0],1,positive,you did so good for yourself though! if you had the mother you deserve she would have the sense to be proud of you. :)
+"the sky, living a happy and amazing life in the clouds.",17,efb71xm,train,[17],1,positive,"the sky, living a happy and amazing life in the clouds."
+There’s still time mate - be careful!,5,ee5d02o,train,[5],1,positive,there’s still time mate - be careful!
+damn thats good,0,ed8p22i,train,[0],1,positive,damn thats good
+Good luck! The life ahead of you holds 1000% more promise than the one you are leaving behind. They caused this ... not you.,15,edogxbv,train,[15],1,positive,good luck! the life ahead of you holds 1000% more promise than the one you are leaving behind. they caused this ... not you.
+"I came here to say your third paragraph. Yes OP, this is good advice and you can probably find a job pretty quickly. ",20,ee3hre7,train,[20],1,positive,"i came here to say your third paragraph. yes op, this is good advice and you can probably find a job pretty quickly."
+"I, too, am a lot of fun at parties. We can stand together in the corner! ",17,ef9tryf,train,[17],1,positive,"i, too, am a lot of fun at parties. we can stand together in the corner!"
+"Yep, famous German basketball player. 7’ tall. ",4,ee7w54w,train,[4],1,positive,"yep, famous german basketball player. 7’ tall."
+"Props to your dad, you dodged a big bullet there",0,eesw3iy,train,[0],1,positive,"props to your dad, you dodged a big bullet there"
+Agreed. He always sounded like he was forcing to much air out of his lungs when he talked to try to have a more intimidating voice.,4,eddlyx6,dev,[4],1,positive,agreed. he always sounded like he was forcing to much air out of his lungs when he talked to try to have a more intimidating voice.
+This was definitely worth the $1000+ it cost to do,4,ef1qgf9,test,[4],1,positive,this was definitely worth the $1000+ it cost to do
+"Your logo was amazing, your sushi was not.",0,ed8jq64,train,[0],1,positive,"your logo was amazing, your sushi was not."
+I've seen so many of these and I still have a massive amount of difficulty believing it is possible.,4,eetu8gb,test,[4],1,positive,i've seen so many of these and i still have a massive amount of difficulty believing it is possible.
+"Good idea, brought to the table by a questionable at best minister, likely for the purpose of shifting focus away from his failures. ",0,edlbell,test,[0],1,positive,"good idea, brought to the table by a questionable at best minister, likely for the purpose of shifting focus away from his failures."
+Great to hear lol I just ordered a ton for my shop so that’s reassuring,0,efba8ft,dev,[0],1,positive,great to hear lol i just ordered a ton for my shop so that’s reassuring
+"[NAME] was good in ""My Love from the Star"".",0,eeba116,train,[0],1,positive,"[name] was good in ""my love from the star""."
+"No offense taken, and I agree with your last statement.",4,ef4eh5e,test,[4],1,positive,"no offense taken, and i agree with your last statement."
+I love this so much. Helpful and hilarious!,"1,18",eezi4ba,dev,"[1, 18]",2,positive,i love this so much. helpful and hilarious!
+yeah. thanks for your reply,15,eddez5c,train,[15],1,positive,yeah. thanks for your reply
+"Nope, you weren't in the wrong at all.",4,efbdc5u,train,[4],1,positive,"nope, you weren't in the wrong at all."
+"Thank you, LimbRetrieval-Bot! ",15,efh9fr6,train,[15],1,positive,"thank you, limbretrieval-bot!"
+"Raw, unfiltered athleticism...whoops wrong player *puts down [NAME] player card* A real hard worker...could date the coach's daughter",0,efasqkc,train,[0],1,positive,"raw, unfiltered athleticism...whoops wrong player *puts down [name] player card* a real hard worker...could date the coach's daughter"
+Ah ok. Thank you!,15,eeqig17,train,[15],1,positive,ah ok. thank you!
+Lmao that's a funny coincidence,1,eei7tc0,train,[1],1,positive,lmao that's a funny coincidence
+No problem. Glad you were able to take something away from that.,17,efgrsbw,train,[17],1,positive,no problem. glad you were able to take something away from that.
+Like I said deleted,4,eed3a97,train,[4],1,positive,like i said deleted
+Nope. Has been and still is my favorite,0,eev4n9v,train,[0],1,positive,nope. has been and still is my favorite
+You're such a good troll. Good job! Way to really get into that part. You nailed it!,"0,15",ee3gfo0,dev,"[0, 15]",2,positive,you're such a good troll. good job! way to really get into that part. you nailed it!
+He's not wrong.,4,ef0283o,train,[4],1,positive,he's not wrong.
+Cheers dude. Upvoted!,"0,4,13,17",ef4tyt6,train,"[0, 4, 13, 17]",4,positive,cheers dude. upvoted!
+"Thanks for the warning, I'll probably look into it anyway, but I appreciate you telling me that!",15,eevsiyr,train,[15],1,positive,"thanks for the warning, i'll probably look into it anyway, but i appreciate you telling me that!"
+My gf is a huge TSwift fan and loves Friends. R u tryna steal my girl pal,18,ef7t5xm,train,[18],1,positive,my gf is a huge tswift fan and loves friends. r u tryna steal my girl pal
+"You're very welcome. You do, and I hope (for your sake and especially for your daughters') that things work out for you all.","13,20",eeoj3gh,train,"[13, 20]",2,positive,"you're very welcome. you do, and i hope (for your sake and especially for your daughters') that things work out for you all."
+yes the one place i can reinvent myself over and over without killing the bank account. i think the things there carry a certain personality with them too,4,eda51nn,train,[4],1,positive,yes the one place i can reinvent myself over and over without killing the bank account. i think the things there carry a certain personality with them too
+I love her so much,18,edzdhwe,train,[18],1,positive,i love her so much
+"There is a huge hormone dump around 48-72 hours after birth. Totally normal. Take care of yourself, eat well, and get some rest.",5,edcne00,train,[5],1,positive,"there is a huge hormone dump around 48-72 hours after birth. totally normal. take care of yourself, eat well, and get some rest."
+OH MY GOD OH MY GOD CONGRATS!!!!,13,ee169pr,train,[13],1,positive,oh my god oh my god congrats!!!!
+> How TF did you get to FETISH that quickly? Welcome to the internet. Enjoy your stay.,15,edd35dl,train,[15],1,positive,> how tf did you get to fetish that quickly? welcome to the internet. enjoy your stay.
+TB12 is the greatest,0,eelmsb9,train,[0],1,positive,tb12 is the greatest
+"[NAME] and [NAME] = The hero's we need, but not the hero's we deserve.",0,edpuk1k,test,[0],1,positive,"[name] and [name] = the hero's we need, but not the hero's we deserve."
+"Happy Cake Day Ph_Dank! Today is your day. Dance with fairies, ride a unicorn, swim with mermaids, and chase rainbows.",13,ee6zkjh,train,[13],1,positive,"happy cake day ph_dank! today is your day. dance with fairies, ride a unicorn, swim with mermaids, and chase rainbows."
+"I see you're a new fan, enjoy your stay!",17,eetn1fo,train,[17],1,positive,"i see you're a new fan, enjoy your stay!"
+I'll try and search there. Thanks. Edit: it looks like a bunch of vampire story weebs but whatever,15,eeoid4o,train,[15],1,positive,i'll try and search there. thanks. edit: it looks like a bunch of vampire story weebs but whatever
+My favorite thing is his friend in the back,18,ee57oai,dev,[18],1,positive,my favorite thing is his friend in the back
+Lol that reaction was golden,1,eevtv3g,train,[1],1,positive,lol that reaction was golden
+Aw it’s so nice of OP’s mom to take care of these cubs.,0,eeuu2tn,train,[0],1,positive,aw it’s so nice of op’s mom to take care of these cubs.
+You wont be in pain but you wont feel any relief either. Find what makes you feel comfortable and stick with it,5,edparo9,train,[5],1,positive,you wont be in pain but you wont feel any relief either. find what makes you feel comfortable and stick with it
+Happy to hear this exciting news. Congratulations on your fun-filled morning.,"0,13",ede72f2,train,"[0, 13]",2,positive,happy to hear this exciting news. congratulations on your fun-filled morning.
+"Lol, well if it's any consolation, I thought it was funny",1,ed8j83m,train,[1],1,positive,"lol, well if it's any consolation, i thought it was funny"
+that's so wholesome 💜,0,efcyygb,train,[0],1,positive,that's so wholesome 💜
+Ay i saw that live. You have amazing movement! GG bro!,0,ee7qz65,test,[0],1,positive,ay i saw that live. you have amazing movement! gg bro!
+*The Daily Wire.* Lol.,17,eebutwm,train,[17],1,positive,*the daily wire.* lol.
+Lol just watched this episode,1,ef0c1q6,train,[1],1,positive,lol just watched this episode
+This is so good!,0,efdtvg5,train,[0],1,positive,this is so good!
+That's gonna be the upvote party of the year.,0,edwq5kh,train,[0],1,positive,that's gonna be the upvote party of the year.
+Also feeling very inspired....i will definitely try doing the same thing,4,eelsqss,dev,[4],1,positive,also feeling very inspired....i will definitely try doing the same thing
+"Sex lesson for a 28 year old oh god, but I see the point you’re tryin make and I’ll try it! ",4,edu5179,train,[4],1,positive,"sex lesson for a 28 year old oh god, but i see the point you’re tryin make and i’ll try it!"
+Lmao. I still sing fun with the funk sometimes.,1,eezzv3d,test,[1],1,positive,lmao. i still sing fun with the funk sometimes.
+This is incredible. I love this album so much. Everybody wants to rule the world is so good.,"0,18",eezzz0j,train,"[0, 18]",2,positive,this is incredible. i love this album so much. everybody wants to rule the world is so good.
+"Awesome. Im pretty jelly rn, im on a t-break for a month. Hope you enjoy. Sending positive vibes brother!!",0,edm8uo1,train,[0],1,positive,"awesome. im pretty jelly rn, im on a t-break for a month. hope you enjoy. sending positive vibes brother!!"
+"That’s ridiculous. I’ll read it, thanks.",15,eei34y9,train,[15],1,positive,"that’s ridiculous. i’ll read it, thanks."
+Wait project players magically become great without showing any improvement who would have thought!!!,"0,20",eeb0yzp,train,"[0, 20]",2,positive,wait project players magically become great without showing any improvement who would have thought!!!
+He looks like the son of [NAME] and [NAME].,4,efezmtw,dev,[4],1,positive,he looks like the son of [name] and [name].
+"Agreed 100%, Governor [NAME] will have some say in this, they broke Wisconsin law, plain and simple !",4,ee2kfxs,train,[4],1,positive,"agreed 100%, governor [name] will have some say in this, they broke wisconsin law, plain and simple !"
+Just learn to talk to yourself like [NAME] and you'll only be a little lonely.,5,ed4pnnx,train,[5],1,positive,just learn to talk to yourself like [name] and you'll only be a little lonely.
+*[NAME] (hopefully) wins roast,20,ed8q9nf,train,[20],1,positive,*[name] (hopefully) wins roast
+A buddy of mine took his exes ring and taped it to the top of a firework mortar then set it off. It was glorious,0,ed8qey5,train,[0],1,positive,a buddy of mine took his exes ring and taped it to the top of a firework mortar then set it off. it was glorious
+[NAME] has some great videos on the guy. He's definitely a piece of work.,0,efa1b7s,test,[0],1,positive,[name] has some great videos on the guy. he's definitely a piece of work.
+Ive been playing it since this post got loads of upvotes ahahha its great,"0,1",edzmmi6,train,"[0, 1]",2,positive,ive been playing it since this post got loads of upvotes ahahha its great
+"I think, call before you come and limit it to an hour is reasonable if you have relatives that need to be told that. ",4,ed2cvhn,train,[4],1,positive,"i think, call before you come and limit it to an hour is reasonable if you have relatives that need to be told that."
+You're right. I forgot more Democratic seats were up for reelection! Thanks!,"4,15",edty6dk,train,"[4, 15]",2,positive,you're right. i forgot more democratic seats were up for reelection! thanks!
+"I know it’s crazy, but I think it would work and they would probably understand ",20,edo1tfn,dev,[20],1,positive,"i know it’s crazy, but i think it would work and they would probably understand"
+"Not probable, I study in the best university in my country, I don't want to stop at all",0,ee7zjtx,train,[0],1,positive,"not probable, i study in the best university in my country, i don't want to stop at all"
+what a crazy ride,"0,13",ef0zwnl,train,"[0, 13]",2,positive,what a crazy ride
+😭I appreciate the feedback <3,0,efepyde,train,[0],1,positive,😭i appreciate the feedback <3
+The thought that the armed forces of the US unironically use it is hilarious.,1,eerzxfz,train,[1],1,positive,the thought that the armed forces of the us unironically use it is hilarious.
+Love [NAME]! MAGA and [NAME]! [NAME]! But this is not helping....,18,efhapq5,train,[18],1,positive,love [name]! maga and [name]! [name]! but this is not helping....
+Happy birthday and I'm really glad I won't be feeling like you when you wake up tomorrow,"13,17",eee001l,train,"[13, 17]",2,positive,happy birthday and i'm really glad i won't be feeling like you when you wake up tomorrow
+What a nice moment. Being in nature is super helpful to me for these moments :),0,eeqx7i4,train,[0],1,positive,what a nice moment. being in nature is super helpful to me for these moments :)
+"""A lion never stretches before it hunts."" ... Glad to see he's already on board with Green Bays injury first mindset. ",17,ee4kgd4,train,[17],1,positive,"""a lion never stretches before it hunts."" ... glad to see he's already on board with green bays injury first mindset."
+Not super subtle with my water tool on top though. Thank god for my backyard!,15,edze5e7,train,[15],1,positive,not super subtle with my water tool on top though. thank god for my backyard!
+We're not roasting you. That's not how it works here. Go get help and feel better then come back for proper roasting.,5,effs1ll,train,[5],1,positive,we're not roasting you. that's not how it works here. go get help and feel better then come back for proper roasting.
+"Update: still alive, the paranoia is gone ",4,ed02x3e,train,[4],1,positive,"update: still alive, the paranoia is gone"
+"If you're beignet hunting I also love the ones at Just For You, in the Dogpatch.",18,ed8mfs6,train,[18],1,positive,"if you're beignet hunting i also love the ones at just for you, in the dogpatch."
+[NAME] has a drive that [NAME] doesn't at all. He cares more about his hair than buying a house for his mom from what I have seen.,5,ef33eln,train,[5],1,positive,[name] has a drive that [name] doesn't at all. he cares more about his hair than buying a house for his mom from what i have seen.
+Officer [NAME] is the penultimate FA character. Apart from the fact he's attractive of course AAAAAAAAAAAAH,0,eew885s,train,[0],1,positive,officer [name] is the penultimate fa character. apart from the fact he's attractive of course aaaaaaaaaaaah
+I wanna win this game so bad FJB,8,ee5quyf,train,[8],1,positive,i wanna win this game so bad fjb
+I'm so glad the Ontario government sold off that money pit. /s,17,efdwqzc,train,[17],1,positive,i'm so glad the ontario government sold off that money pit. /s
+"That has to be custom, right? I don’t remember them having any editions like this, looks sweet.",0,eewubsn,train,[0],1,positive,"that has to be custom, right? i don’t remember them having any editions like this, looks sweet."
+"Okay, thank you!",15,eet8we2,train,[15],1,positive,"okay, thank you!"
+There was a time I said the same thing about Zucker. Hope there's something to that.,20,ef1r19n,train,[20],1,positive,there was a time i said the same thing about zucker. hope there's something to that.
+"Holy fuck dude. Use the mute button. Your feelings were hurt with one message, now click it, thanks ^_^",5,efcn510,train,[5],1,positive,"holy fuck dude. use the mute button. your feelings were hurt with one message, now click it, thanks ^_^"
+i’m with you bro best of luck🤞🏼,"4,5",edn4ff4,train,"[4, 5]",2,positive,i’m with you bro best of luck🤞🏼
+Not with that attitude we won't. There are some developments that may change your attitude in the very near future.,20,edmzazs,dev,[20],1,positive,not with that attitude we won't. there are some developments that may change your attitude in the very near future.
+I'm really concerned for those 3200'ish people who voted yes,5,ef9a1z6,train,[5],1,positive,i'm really concerned for those 3200'ish people who voted yes
+Her absence is probably the greatest present she can give you. Enjoy it while you can.,"0,17",edktlg5,train,"[0, 17]",2,positive,her absence is probably the greatest present she can give you. enjoy it while you can.
+"i believe he has a minor ankle injury at the moment, i’m not too worried about his skating ",4,eddmzno,train,[4],1,positive,"i believe he has a minor ankle injury at the moment, i’m not too worried about his skating"
+"come on, Redwings won, Knights need to win. give me another 2-fer, baby!",17,edy8bgh,train,[17],1,positive,"come on, redwings won, knights need to win. give me another 2-fer, baby!"
+[NAME] just played her ass...hehehe,1,eer377f,train,[1],1,positive,[name] just played her ass...hehehe
+"Thank you. Apparently simply stating ""it's from a comic called ""supply side Jesus"" wasn't pedantic enough for that guy.",15,edxxvxe,train,[15],1,positive,"thank you. apparently simply stating ""it's from a comic called ""supply side jesus"" wasn't pedantic enough for that guy."
+> 1 in 4 women will be victims of sexual assault. 4 in 4 idiots will believe this without proof.,4,edx3eg2,train,[4],1,positive,> 1 in 4 women will be victims of sexual assault. 4 in 4 idiots will believe this without proof.
+Thank you for that :) I'm not OP but I am really happy to read your comment.,"15,17",eevgkkp,train,"[15, 17]",2,positive,thank you for that :) i'm not op but i am really happy to read your comment.
+Thanks I will check that out.,15,edzvr1p,dev,[15],1,positive,thanks i will check that out.
+"Nah, she cute dawg. ",0,edfquym,train,[0],1,positive,"nah, she cute dawg."
+"I agree, it would be a bore if everybody agreed with everyone else. ",4,eektj2t,train,[4],1,positive,"i agree, it would be a bore if everybody agreed with everyone else."
+I was ok till that last one.,4,edkhe6r,train,[4],1,positive,i was ok till that last one.
+There will always be a difference between a friend and a true friend,4,ed74490,train,[4],1,positive,there will always be a difference between a friend and a true friend
+"""hey guys can you let me get potg?"" ""HAHAHAHA"" ",1,eedkqtk,dev,[1],1,positive,"""hey guys can you let me get potg?"" ""hahahaha"""
+Glad those underprivileged West Loop kids will finally have something nice to take advantage of.,15,ee9wvg6,train,[15],1,positive,glad those underprivileged west loop kids will finally have something nice to take advantage of.
+You two seem nice.,0,edv4tui,train,[0],1,positive,you two seem nice.
+Nah. Enjoy your free food,17,ef1nrjy,dev,[17],1,positive,nah. enjoy your free food
+I think he's probably (hopefully) more interested in the URL of the page... :D,20,eehchsn,train,[20],1,positive,i think he's probably (hopefully) more interested in the url of the page... :d
+You should see a therapist if it‘s affecting your life or your mental health that much.,5,ed7hgxg,train,[5],1,positive,you should see a therapist if it‘s affecting your life or your mental health that much.
+Thanks bud!,15,effa2lu,train,[15],1,positive,thanks bud!
+"haha I didnt remember that Rampage was there live commentating for that one, good stuff. ","0,1",eevq7zp,train,"[0, 1]",2,positive,"haha i didnt remember that rampage was there live commentating for that one, good stuff."
+I mean it’s a default subreddit soooo... not really saying much lol,1,eewld6b,train,[1],1,positive,i mean it’s a default subreddit soooo... not really saying much lol
+"This should help, especially 3.1: too: New Year and best of luck in reaching your goals!",20,eds3orx,train,[20],1,positive,"this should help, especially 3.1: too: new year and best of luck in reaching your goals!"
+I’m proud of you for moving out You deserve peace and happiness! Independence is the sweetest thing.,21,ef9qm7k,dev,[21],1,positive,i’m proud of you for moving out you deserve peace and happiness! independence is the sweetest thing.
+"Loving it too, has made me forget about BO4 & Destiny 2...so addicting! ",18,ef8kvdu,train,[18],1,positive,"loving it too, has made me forget about bo4 & destiny 2...so addicting!"
+Just try really hard to not ghost her and give her some kind of closure. Ghosting will most likely hurt more... Good luck.,5,ed5qg38,train,[5],1,positive,just try really hard to not ghost her and give her some kind of closure. ghosting will most likely hurt more... good luck.
+My guess is that we will get it done at $9.1 for 8 years. Slightly high number now that will seem like a bargain in 4-5 years.,"4,20",effts66,dev,"[4, 20]",2,positive,my guess is that we will get it done at $9.1 for 8 years. slightly high number now that will seem like a bargain in 4-5 years.
+I do. but some people love it,18,eeb5c5j,train,[18],1,positive,i do. but some people love it
+What an amazing guy.,0,efc0dqy,train,[0],1,positive,what an amazing guy.
+"Thanks, and play ball!",15,edb9itc,train,[15],1,positive,"thanks, and play ball!"
+Beautiful play by [NAME]. Dude gets better every game he plays.,0,edf27jk,train,[0],1,positive,beautiful play by [name]. dude gets better every game he plays.
+"Thanks, the date went really well! I feel for you, it will be a while for me too. ",15,edlxpg8,train,[15],1,positive,"thanks, the date went really well! i feel for you, it will be a while for me too."
+I love that this Subreddit has so many good food suggestions! I'm kinda new to the area and still getting my bearings.,0,eefy8i9,train,[0],1,positive,i love that this subreddit has so many good food suggestions! i'm kinda new to the area and still getting my bearings.
+Great idea! Thanks :),15,eeoi9p4,test,[15],1,positive,great idea! thanks :)
+I love this story. So much.,18,edde6us,train,[18],1,positive,i love this story. so much.
+Hahaha and those pathetic elderly taking computer classes. What worthless trash people XD,1,edqpdcx,train,[1],1,positive,hahaha and those pathetic elderly taking computer classes. what worthless trash people xd
+Just goes to show it takes 0 skill to play that hero,4,ef1q5yu,dev,[4],1,positive,just goes to show it takes 0 skill to play that hero
+"Wonderful :D, she looks like [NAME] from Frozen, or [NAME] form Dota 2. Great job!",0,ee9jfaf,train,[0],1,positive,"wonderful :d, she looks like [name] from frozen, or [name] form dota 2. great job!"
+I WaS KIddInG i loVE U lOLlOL,"1,18",eeok247,train,"[1, 18]",2,positive,i was kidding i love u lollol
+"I absolutely think this is possible, and for the good of our team: *TOLES FINDS DEM HOLES!*",4,eeavko5,train,[4],1,positive,"i absolutely think this is possible, and for the good of our team: *toles finds dem holes!*"
+This is honestly amazing.,0,edr95m4,train,[0],1,positive,this is honestly amazing.
+I wish I could buy one! So cute!!!,"8,18",eenmlsv,dev,"[8, 18]",2,positive,i wish i could buy one! so cute!!!
+Things are much better then they were a few decades ago but we’re still shrinking.,0,efgolzy,dev,[0],1,positive,things are much better then they were a few decades ago but we’re still shrinking.
+i do love how absolutely distraught the girls look,18,ef4qba4,train,[18],1,positive,i do love how absolutely distraught the girls look
+Phoenix sunrises and sunsets have been nice the past week with all the clouds and rain - beautiful shot!,17,eecozjj,train,[17],1,positive,phoenix sunrises and sunsets have been nice the past week with all the clouds and rain - beautiful shot!
+It’s amazing.,13,edw7b8p,train,[13],1,positive,it’s amazing.
+"Same with [NAME], she’s simply stunning at any age. ",0,ee3f5km,train,[0],1,positive,"same with [name], she’s simply stunning at any age."
+I have a cold too 😿. Hope you feel better!,"5,20",ed8qrd9,train,"[5, 20]",2,positive,i have a cold too 😿. hope you feel better!
+This is good for people who pilots as well and rely on Tablets or phones for mapping,4,ed9pmlh,train,[4],1,positive,this is good for people who pilots as well and rely on tablets or phones for mapping
+Additional space race,4,edzboca,train,[4],1,positive,additional space race
+"Love the flower, and hope you feel better!",18,ed05x1k,train,[18],1,positive,"love the flower, and hope you feel better!"
+[NAME]! You made me the happiest girl that could eva be!,17,efdq07j,train,[17],1,positive,[name]! you made me the happiest girl that could eva be!
+Had a whole grilled lamb at an Indian restaurant once for a corporate event. It was amazing,0,ef33rqv,train,[0],1,positive,had a whole grilled lamb at an indian restaurant once for a corporate event. it was amazing
+Omgg yes [NAME] precious,0,ee3tmzl,train,[0],1,positive,omgg yes [name] precious
+I'm pretty excited to see how [NAME] develops. Appears that he could be a decent enough player in the future.,"13,20",ed9mqxe,dev,"[13, 20]",2,positive,i'm pretty excited to see how [name] develops. appears that he could be a decent enough player in the future.
+There are [NAME] fans on this subreddit. Awesome,0,eebdvhj,train,[0],1,positive,there are [name] fans on this subreddit. awesome
+How exciting.,13,eeu0sv8,train,[13],1,positive,how exciting.
+Did you mean all of Massachusetts or just Boston? Because I'm pretty sure Western Mass drives well.,4,ee1i5pv,train,[4],1,positive,did you mean all of massachusetts or just boston? because i'm pretty sure western mass drives well.
+"Whoa now, easy there on the logic.",13,edbcx06,train,[13],1,positive,"whoa now, easy there on the logic."
+That’s absolutely fantastic but I literally was only pointing out the last time I can remember Connecticut being in the national spotlight.,0,edrdsnb,dev,[0],1,positive,that’s absolutely fantastic but i literally was only pointing out the last time i can remember connecticut being in the national spotlight.
+Katy/cypress area is just as bad if not worse in some areas. Luckily we only saw one driver obviously drunk but there were several wrecks. Be safe everyone,5,ed06i70,train,[5],1,positive,katy/cypress area is just as bad if not worse in some areas. luckily we only saw one driver obviously drunk but there were several wrecks. be safe everyone
+Good for you for sharing... It must of been very very hard... Good luck in yr journey,20,efapzhm,train,[20],1,positive,good for you for sharing... it must of been very very hard... good luck in yr journey
+The nails are great,0,eeyp552,dev,[0],1,positive,the nails are great
+"Not everyone find it meaningful, but it helped me and my friends at least :) Hope others may find it useful too","4,20",eeo5c33,train,"[4, 20]",2,positive,"not everyone find it meaningful, but it helped me and my friends at least :) hope others may find it useful too"
+I love your username.,18,edlyvy1,train,[18],1,positive,i love your username.
+For fun!,17,eetk1rn,train,[17],1,positive,for fun!
+Not gonna bother reading that you're not gonna change my mind lol,1,ef7y1sl,train,[1],1,positive,not gonna bother reading that you're not gonna change my mind lol
+"As an Aaron Jones owner, I did hate [NAME]. Lol but I’d still like the hire and just pray he becomes more innovative.",20,edbbnj9,train,[20],1,positive,"as an aaron jones owner, i did hate [name]. lol but i’d still like the hire and just pray he becomes more innovative."
+I'm so hyped to see this mitchy and matthews line,"8,13",eet3k71,train,"[8, 13]",2,positive,i'm so hyped to see this mitchy and matthews line
+Agreed to your statement,4,ed24wv0,dev,[4],1,positive,agreed to your statement
+I love [NAME] and totally understand. I hope she and [NAME] are able to have their healthy baby.,"18,20",eedqp50,train,"[18, 20]",2,positive,i love [name] and totally understand. i hope she and [name] are able to have their healthy baby.
+EVERY POST YOU MAKE IS AMAZING THANKS MY MAN,"0,15",ef5abzn,train,"[0, 15]",2,positive,every post you make is amazing thanks my man
+What a sweetheart.,"0,18",edq5mpc,train,"[0, 18]",2,positive,what a sweetheart.
+I have a sudden urge to delete my reddit account,8,ef278en,dev,[8],1,positive,i have a sudden urge to delete my reddit account
+It still cracks me up when people call me [NAME].,1,ed74mr5,train,[1],1,positive,it still cracks me up when people call me [name].
+So happy for you :),17,ee0psvl,test,[17],1,positive,so happy for you :)
+That looks like a fun group,17,edvp4um,train,[17],1,positive,that looks like a fun group
+"Get a second opinion from a different doctor. Eczema can get exacerbated by home remedies sometimes, so be sure to check with another doc first. ",5,ef1gm6j,test,[5],1,positive,"get a second opinion from a different doctor. eczema can get exacerbated by home remedies sometimes, so be sure to check with another doc first."
+This...is just beautiful,0,eepg6xc,train,[0],1,positive,this...is just beautiful
+"Yep. If we don't come up with a solution, there is no need for solutions to anything else.",4,edudv43,test,[4],1,positive,"yep. if we don't come up with a solution, there is no need for solutions to anything else."
+"Yeah, I think we're on the same page. Maybe a different sentence, but the same page.",4,ee8p9i5,train,[4],1,positive,"yeah, i think we're on the same page. maybe a different sentence, but the same page."
+Nah man. I just changed my mind. I've gotten pms from here before lol.,"1,4",efh5yxp,dev,"[1, 4]",2,positive,nah man. i just changed my mind. i've gotten pms from here before lol.
+"""You should be so lucky."" Bonus points if they get confused. ",0,ee5ml7l,test,[0],1,positive,"""you should be so lucky."" bonus points if they get confused."
+[NAME]. And I’m not even trolling. I seriously love him.,18,eejuopn,train,[18],1,positive,[name]. and i’m not even trolling. i seriously love him.
+I love when [NAME] plays like this,18,edf316a,train,[18],1,positive,i love when [name] plays like this
+He’d probably be on best behavior... for a while.,20,ee4qjbh,train,[20],1,positive,he’d probably be on best behavior... for a while.
+If anything [NAME] has shown he can do a lot with very little. The Bucs are just a fun team to watch,1,edk9798,train,[1],1,positive,if anything [name] has shown he can do a lot with very little. the bucs are just a fun team to watch
+Thank u!!! Im gonna try this one bless u,15,efa4n3a,train,[15],1,positive,thank u!!! im gonna try this one bless u
+TeamViolet going strong fam!,0,ee7crld,test,[0],1,positive,teamviolet going strong fam!
+You know damn well it is.,4,ede0kvr,dev,[4],1,positive,you know damn well it is.
+"Man, never underestimate the power of a crock pot, some frozen chicken, veggies and cottage cheese.",4,edv18gz,test,[4],1,positive,"man, never underestimate the power of a crock pot, some frozen chicken, veggies and cottage cheese."
+She loves it. Watch Rick and Morty. Do it yourself.,18,edz6eeo,train,[18],1,positive,she loves it. watch rick and morty. do it yourself.
+"[NAME] doesn’t use reddit, but I’ll bring it up with her. She might find some good support there. Cheers! ",5,eda72p2,train,[5],1,positive,"[name] doesn’t use reddit, but i’ll bring it up with her. she might find some good support there. cheers!"
+"Oh it's a well known phenomenon, unsure exactly what it is but I think it's a bit of princess syndrome with mental posho co morbidity. ",4,edspn7b,dev,[4],1,positive,"oh it's a well known phenomenon, unsure exactly what it is but i think it's a bit of princess syndrome with mental posho co morbidity."
+"thanks, just sold my house to go all in",15,eesc3l6,train,[15],1,positive,"thanks, just sold my house to go all in"
+It was always kind of a consideration when I did have opening and closing blinds. None of them problems anymore.,4,edwpq57,train,[4],1,positive,it was always kind of a consideration when i did have opening and closing blinds. none of them problems anymore.
+Thank you I appreciate it,"0,15",ee5gp13,train,"[0, 15]",2,positive,thank you i appreciate it
+Dude nice catch lol,1,eet3icg,train,[1],1,positive,dude nice catch lol
+[NAME] i will laugh so hard if [NAME] actually bombs AS5,1,ednr3zl,train,[1],1,positive,[name] i will laugh so hard if [name] actually bombs as5
+Protesting in general is an emotional response. People’s attachment to their cause grows stronger in the face of confrontation and adversity.,4,ef9rjqp,train,[4],1,positive,protesting in general is an emotional response. people’s attachment to their cause grows stronger in the face of confrontation and adversity.
+Absolutely nothing can go wrong.,4,ef85aqy,dev,[4],1,positive,absolutely nothing can go wrong.
+"I'm glad I decided to watch this. Intense, entertaining football with an expert demonstration of how-not-to-use-VAR thrown in for free.",17,eeq0bok,train,[17],1,positive,"i'm glad i decided to watch this. intense, entertaining football with an expert demonstration of how-not-to-use-var thrown in for free."
+Would need the #1 overall in 2 years... should try to get a first in next years draft for AB and hope that team tanks,20,edjcxqt,train,[20],1,positive,would need the #1 overall in 2 years... should try to get a first in next years draft for ab and hope that team tanks
+"> and the top 20% of wealthiest [NAME] own 92% of stock Well, I hope they had a wonderful December, then.",20,eda41eh,train,[20],1,positive,"> and the top 20% of wealthiest [name] own 92% of stock well, i hope they had a wonderful december, then."
+That’s so cute I wish I was that talented at drawing haha. I love art like that it’s adorable,"0,18",ee6eeaz,train,"[0, 18]",2,positive,that’s so cute i wish i was that talented at drawing haha. i love art like that it’s adorable
+I want to SO bad,8,eeropj0,train,[8],1,positive,i want to so bad
+"Damn, you just reminded me how good that feels...",17,ee6klfn,train,[17],1,positive,"damn, you just reminded me how good that feels..."
+is a really nice resource i found while trying to find out how to write my first non-new grad resume. Hope it helps!,20,edek4e9,train,[20],1,positive,is a really nice resource i found while trying to find out how to write my first non-new grad resume. hope it helps!
+"I would applaud, but a polite golf clap seems more appropriate. Well done. 👏 👏 ","0,4,20",edvnypa,train,"[0, 4, 20]",3,positive,"i would applaud, but a polite golf clap seems more appropriate. well done. 👏 👏"
+"I hope you find him, but WHY didn't you exchange numbers???",20,effi6ad,train,[20],1,positive,"i hope you find him, but why didn't you exchange numbers???"
+Wow I forgot we were competing with Sevilla for 3rd place. That makes this win even more important then!,13,eegfysw,dev,[13],1,positive,wow i forgot we were competing with sevilla for 3rd place. that makes this win even more important then!
+I'm glad you managed to find your own fun and most probably made a big contribution for this great ending. The whole masked rogue idea was amazing,"0,23",eev9k10,train,"[0, 23]",2,positive,i'm glad you managed to find your own fun and most probably made a big contribution for this great ending. the whole masked rogue idea was amazing
+"Hahahahah, I will consider",1,ed7b8h4,train,[1],1,positive,"hahahahah, i will consider"
+She’s sexy I’d hit.,0,eefmlnv,test,[0],1,positive,she’s sexy i’d hit.
+Lol imagine googling “whore” to jack off,1,edfumvc,train,[1],1,positive,lol imagine googling “whore” to jack off
+"Have to admit, a completed quest log would've been nice.",4,edrim01,train,[4],1,positive,"have to admit, a completed quest log would've been nice."
+"I was just kind of born into it, although ironically I was raised a cubs fan as well.","4,21",edkmzu4,train,"[4, 21]",2,positive,"i was just kind of born into it, although ironically i was raised a cubs fan as well."
+Well thats survival sweety. Run away live to fight another day. You on the other hand are the one that learns the hard way and ends up dying first!,5,edqza66,dev,[5],1,positive,well thats survival sweety. run away live to fight another day. you on the other hand are the one that learns the hard way and ends up dying first!
+"Your VR program is a *game* changer I see what you did there, [NAME]",0,ef83mgq,train,[0],1,positive,"your vr program is a *game* changer i see what you did there, [name]"
+I fell asleep with the feeds on last night and woke up pretty frightened at the noises coming from my computer. Thank you for casting Tom BB hahahaha,15,ef4futj,train,[15],1,positive,i fell asleep with the feeds on last night and woke up pretty frightened at the noises coming from my computer. thank you for casting tom bb hahahaha
+a romantic one :),17,edrl92p,dev,[17],1,positive,a romantic one :)
+"Haha, my apologies!",1,ed7pe2z,dev,[1],1,positive,"haha, my apologies!"
+Yeah [NAME] is a pretty weird guy.,4,edcohgq,train,[4],1,positive,yeah [name] is a pretty weird guy.
+Sweet! This just keeps getting better. Have a good one,8,edccquv,train,[8],1,positive,sweet! this just keeps getting better. have a good one
+I love this! Thanks for putting a smile on my face this morning.,18,eeu2tj3,train,[18],1,positive,i love this! thanks for putting a smile on my face this morning.
+I like it A LOT.,"0,18",eeq33g6,train,"[0, 18]",2,positive,i like it a lot.
+Don’t be silly. Fiat on/off ramps will always be centralized.,5,edaox4f,train,[5],1,positive,don’t be silly. fiat on/off ramps will always be centralized.
+I haven’t seen a good repost in a while. Thank OP I’m mean karma whore,15,ed2qso3,train,[15],1,positive,i haven’t seen a good repost in a while. thank op i’m mean karma whore
+Kirkland liquor is amazing. I can get a cheap bottle of vodka or scotch that's basically a mid tier bottle for half the price.,0,efdbtuq,train,[0],1,positive,kirkland liquor is amazing. i can get a cheap bottle of vodka or scotch that's basically a mid tier bottle for half the price.
+i love casual racism,18,eeahmox,train,[18],1,positive,i love casual racism
+I'm excited for [NAME]/ [NAME] moments. My flair(s),13,eeh08oe,train,[13],1,positive,i'm excited for [name]/ [name] moments. my flair(s)
+I feel like I know her. Is this Tampa by any chance?,18,eelracf,train,[18],1,positive,i feel like i know her. is this tampa by any chance?
+Truly a blessed day for you! Shine on!,"5,20",ed7g3d1,train,"[5, 20]",2,positive,truly a blessed day for you! shine on!
+You might not be eating enough. You almost have to double. 2000 calories of meat vs 2000 calories of veggies is a HUGR difference.,5,ef56a23,dev,[5],1,positive,you might not be eating enough. you almost have to double. 2000 calories of meat vs 2000 calories of veggies is a hugr difference.
+"The [NAME], a great bunch of lads",0,edgjvyh,test,[0],1,positive,"the [name], a great bunch of lads"
+This is cute.,0,efbmexp,train,[0],1,positive,this is cute.
+This type of discussion is exactly what I came to r/medicine for. Thanks guys!,15,edx0hvk,train,[15],1,positive,this type of discussion is exactly what i came to r/medicine for. thanks guys!
+I gave him a hug and told him how glad I was that he was okay after the police assault. He’s amazing!,"0,5",eezjo56,test,"[0, 5]",2,positive,i gave him a hug and told him how glad i was that he was okay after the police assault. he’s amazing!
+"Ahh, that's why I love my country. ",18,ed2jgj6,dev,[18],1,positive,"ahh, that's why i love my country."
+I’m getting visions of bitcoin private all over again. Good luck guys.,20,ef7nnrx,train,[20],1,positive,i’m getting visions of bitcoin private all over again. good luck guys.
+How illuminating.,0,efh510l,test,[0],1,positive,how illuminating.
+"That's fucking awesome! I had no idea they would straight up off a dude for trifling! Lmao Winning information forsure, cheers man.",1,edd5tdy,train,[1],1,positive,"that's fucking awesome! i had no idea they would straight up off a dude for trifling! lmao winning information forsure, cheers man."
+"Yeah I'd recommend it, definitely an easy watch",4,eesa65i,test,[4],1,positive,"yeah i'd recommend it, definitely an easy watch"
+"Yeah fair, plus this sub tends to go hard in different directions so it becomes extra hard to know if someone really is just that far gone.",4,ef14qcj,test,[4],1,positive,"yeah fair, plus this sub tends to go hard in different directions so it becomes extra hard to know if someone really is just that far gone."
+"Yeah lol like I'm cool with signing/drafting DL but pls not in the first like 3 rounds lol, much less at 2.","1,23",eesghki,train,"[1, 23]",2,positive,"yeah lol like i'm cool with signing/drafting dl but pls not in the first like 3 rounds lol, much less at 2."
+Haha that literally made me laugh out loud OMG I'm still dying. Take this upvote man. Well deserved,"1,15,17",eec3s6v,train,"[1, 15, 17]",3,positive,haha that literally made me laugh out loud omg i'm still dying. take this upvote man. well deserved
+Obviously. If we were able to make such logical risk/reward assessments it wouldn't be a problem.,4,ef9i3og,train,[4],1,positive,obviously. if we were able to make such logical risk/reward assessments it wouldn't be a problem.
+"Please be [NAME]. I like [NAME], for the record. But I'm def willing to part ways with him. ","0,8",ee57r2z,train,"[0, 8]",2,positive,"please be [name]. i like [name], for the record. but i'm def willing to part ways with him."
+"I reallllly loved the show. It disturbed me a lot, definitely. But I want more now.",18,edpwisu,dev,[18],1,positive,"i reallllly loved the show. it disturbed me a lot, definitely. but i want more now."
+I’d say every of those subreddits are freaking out but it’s basically the same people lol,1,eewgjyx,train,[1],1,positive,i’d say every of those subreddits are freaking out but it’s basically the same people lol
+His mind is free of anxiety he is now able to concentrate,4,eey4r5w,train,[4],1,positive,his mind is free of anxiety he is now able to concentrate
+Make a great gag gift,0,edkky6x,dev,[0],1,positive,make a great gag gift
+Such a good one,0,eelnahr,train,[0],1,positive,such a good one
+I did it. Lol.,1,edawooh,train,[1],1,positive,i did it. lol.
+I love my cheek bones and my skin tone (this one took me a while to accept!).,18,efa1090,train,[18],1,positive,i love my cheek bones and my skin tone (this one took me a while to accept!).
+"I know, I know. I wish Reptile had a better fate. ",8,ef1vunt,train,[8],1,positive,"i know, i know. i wish reptile had a better fate."
+"Holy [NAME], our hope and handmaid of the [NAME], pray for us!","15,20",ee8gvrn,train,"[15, 20]",2,positive,"holy [name], our hope and handmaid of the [name], pray for us!"
+"If it’s a one hit kill like the regular crossbow, absolutely would be a fantastic crate weapon.",4,efd7bye,train,[4],1,positive,"if it’s a one hit kill like the regular crossbow, absolutely would be a fantastic crate weapon."
+[NAME] and [NAME] are my favorite gay couple,"0,18",eduqbfa,test,"[0, 18]",2,positive,[name] and [name] are my favorite gay couple
